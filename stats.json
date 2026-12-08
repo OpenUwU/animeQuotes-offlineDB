@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9287,
+  "totalQuotes": 9288,
   "totalAnime": 731,
   "totalCharacters": 2319,
-  "lastUpdated": "2026-10-05T13:46:17.234Z",
+  "lastUpdated": "2026-12-08T12:30:53.879Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -4075,7 +4075,7 @@
     {
       "name": "Tate no Yuusha no Nariagari",
       "anilistId": 99263,
-      "totalQuotes": 6,
+      "totalQuotes": 7,
       "totalCharacters": 2
     },
     {

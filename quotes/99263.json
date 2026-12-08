@@ -1,9 +1,9 @@
 {
   "name": "Tate no Yuusha no Nariagari",
   "anilistId": 99263,
-  "totalQuotes": 6,
+  "totalQuotes": 7,
   "totalCharacters": 2,
-  "lastUpdated": "2026-09-20T13:07:56.937Z",
+  "lastUpdated": "2026-12-08T12:30:53.856Z",
   "quotes": [
     {
       "id": "quote_9233_1789909676937",
@@ -34,6 +34,11 @@
       "id": "quote_9238_1789909676937",
       "character": "Naofumi Iwatani",
       "quote": "Listen well. If you can't fight, then I won't be able to look after you anymore. A wave that threatens the world's existence is coming soon. I have to get as strong as I can before it does. But defense is all I'm good for. I need someone to fight for me. If you can't do it, I'll get someone else."
+    },
+    {
+      "id": "quote_9288_1796733053856",
+      "character": "Naofumi Iwatani",
+      "quote": "Compared to you, a single gold coin means nothing."
     }
   ]
 }
