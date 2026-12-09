@@ -1,7 +1,7 @@
 {
   "name": "My Hero Academia",
   "anilistId": 21459,
-  "totalQuotes": 14,
+  "totalQuotes": 15,
   "totalCharacters": 7,
   "quotes": [
     {
@@ -73,7 +73,12 @@
       "id": "quote_9284_1791108510649",
       "character": "Izuku Midoriya",
       "quote": "A smiling, dependable, cool hero…That’s what I wanna be! That’s why I’m giving it everything. For everyone!"
+    },
+    {
+      "id": "quote_9296_1796825164293",
+      "character": "Izuku Midoriya",
+      "quote": "Whatever you say All Might, I’ll step up to this challenge! As long as you’re by my side, I can do anything. That’s how I feel anyway."
     }
   ],
-  "lastUpdated": "2026-10-04T10:08:30.649Z"
+  "lastUpdated": "2026-12-09T14:06:04.293Z"
 }

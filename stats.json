@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9295,
-  "totalAnime": 731,
-  "totalCharacters": 2323,
-  "lastUpdated": "2026-12-09T09:34:37.685Z",
+  "totalQuotes": 9301,
+  "totalAnime": 732,
+  "totalCharacters": 2324,
+  "lastUpdated": "2026-12-09T14:06:10.145Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -3889,7 +3889,7 @@
     {
       "name": "My Hero Academia",
       "anilistId": 21459,
-      "totalQuotes": 14,
+      "totalQuotes": 15,
       "totalCharacters": 7
     },
     {
@@ -4275,6 +4275,12 @@
       "anilistId": 130696,
       "totalQuotes": 4,
       "totalCharacters": 3
+    },
+    {
+      "name": "Blue Lock",
+      "anilistId": 137822,
+      "totalQuotes": 5,
+      "totalCharacters": 1
     },
     {
       "name": "SPY×FAMILY",
