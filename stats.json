@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9289,
+  "totalQuotes": 9295,
   "totalAnime": 731,
-  "totalCharacters": 2320,
-  "lastUpdated": "2026-12-08T12:33:59.489Z",
+  "totalCharacters": 2323,
+  "lastUpdated": "2026-12-09T09:34:37.685Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -259,8 +259,8 @@
     {
       "name": "Hunter X Hunter",
       "anilistId": 136,
-      "totalQuotes": 36,
-      "totalCharacters": 16
+      "totalQuotes": 37,
+      "totalCharacters": 17
     },
     {
       "name": "Kannazuki no Miko",
@@ -3835,7 +3835,7 @@
     {
       "name": "Re:ZERO -Starting Life in Another World-",
       "anilistId": 21355,
-      "totalQuotes": 13,
+      "totalQuotes": 16,
       "totalCharacters": 4
     },
     {
@@ -4111,8 +4111,8 @@
     {
       "name": "Tensei Shitara Slime Datta Ken",
       "anilistId": 101280,
-      "totalQuotes": 6,
-      "totalCharacters": 2
+      "totalQuotes": 7,
+      "totalCharacters": 3
     },
     {
       "name": "Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai",
@@ -4369,8 +4369,8 @@
     {
       "name": "Oni no Hanayome",
       "anilistId": 194219,
-      "totalQuotes": 4,
-      "totalCharacters": 1
+      "totalQuotes": 5,
+      "totalCharacters": 2
     },
     {
       "name": "LIAR GAME",
