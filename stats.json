@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9303,
-  "totalAnime": 732,
-  "totalCharacters": 2325,
-  "lastUpdated": "2026-12-10T11:42:27.544Z",
+  "totalQuotes": 9313,
+  "totalAnime": 733,
+  "totalCharacters": 2330,
+  "lastUpdated": "2026-12-10T18:30:44.215Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -4117,8 +4117,8 @@
     {
       "name": "Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai",
       "anilistId": 101291,
-      "totalQuotes": 5,
-      "totalCharacters": 1
+      "totalQuotes": 6,
+      "totalCharacters": 2
     },
     {
       "name": "Vinland Saga",
@@ -4237,7 +4237,7 @@
     {
       "name": "Tokyo Revengers",
       "anilistId": 120120,
-      "totalQuotes": 7,
+      "totalQuotes": 8,
       "totalCharacters": 2
     },
     {
@@ -4249,8 +4249,8 @@
     {
       "name": "Horimiya",
       "anilistId": 124080,
-      "totalQuotes": 6,
-      "totalCharacters": 2
+      "totalQuotes": 7,
+      "totalCharacters": 3
     },
     {
       "name": "Monster",
@@ -4279,8 +4279,8 @@
     {
       "name": "Blue Lock",
       "anilistId": 137822,
-      "totalQuotes": 5,
-      "totalCharacters": 1
+      "totalQuotes": 6,
+      "totalCharacters": 2
     },
     {
       "name": "SPY×FAMILY",
@@ -4310,6 +4310,12 @@
       "name": "Ore dake Level Up na Ken",
       "anilistId": 151807,
       "totalQuotes": 5,
+      "totalCharacters": 2
+    },
+    {
+      "name": "Kaijuu 8-gou",
+      "anilistId": 153288,
+      "totalQuotes": 6,
       "totalCharacters": 2
     },
     {

@@ -1,9 +1,9 @@
 {
   "name": "Horimiya",
   "anilistId": 124080,
-  "totalQuotes": 6,
-  "totalCharacters": 2,
-  "lastUpdated": "2026-09-24T19:18:41.074Z",
+  "totalQuotes": 7,
+  "totalCharacters": 3,
+  "lastUpdated": "2026-12-10T18:29:46.033Z",
   "quotes": [
     {
       "id": "quote_9243_1790277521074",
@@ -34,6 +34,11 @@
       "id": "quote_9248_1790277521074",
       "character": "Izumi Miyamura",
       "quote": "I didn't fall in love with a 'normal girl.' I fell in love with you."
+    },
+    {
+      "id": "quote_9304_1796927386033",
+      "character": "Remi Ayasaki",
+      "quote": "You look really cute, Sakura."
     }
   ]
 }

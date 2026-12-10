@@ -1,9 +1,9 @@
 {
   "name": "Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai",
   "anilistId": 101291,
-  "totalQuotes": 5,
-  "totalCharacters": 1,
-  "lastUpdated": "2026-10-02T08:03:07.511Z",
+  "totalQuotes": 6,
+  "totalCharacters": 2,
+  "lastUpdated": "2026-12-10T18:30:37.959Z",
   "quotes": [
     {
       "id": "quote_9276_1790928187510",
@@ -29,6 +29,11 @@
       "id": "quote_9280_1790928187510",
       "character": "Sakuta Azusagawa",
       "quote": "Your scars are proof that you've lived."
+    },
+    {
+      "id": "quote_9306_1796927437959",
+      "character": "Rio Futaba",
+      "quote": "Being honest hurts, but lies hurt more in the end."
     }
   ]
 }

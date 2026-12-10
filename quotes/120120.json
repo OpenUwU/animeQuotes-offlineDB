@@ -1,9 +1,9 @@
 {
   "name": "Tokyo Revengers",
   "anilistId": 120120,
-  "totalQuotes": 7,
+  "totalQuotes": 8,
   "totalCharacters": 2,
-  "lastUpdated": "2026-10-04T18:46:55.925Z",
+  "lastUpdated": "2026-12-10T18:30:44.205Z",
   "quotes": [
     {
       "id": "quote_9255_1790530765337",
@@ -39,6 +39,11 @@
       "id": "quote_9286_1791139615925",
       "character": "Takemichi Hanagaki",
       "quote": "I have to fight. I can’t run away."
+    },
+    {
+      "id": "quote_9313_1796927444205",
+      "character": "Draken",
+      "quote": "We’ll deal with our problems in our own world."
     }
   ]
 }
