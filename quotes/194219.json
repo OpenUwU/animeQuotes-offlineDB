@@ -1,9 +1,9 @@
 {
   "name": "Oni no Hanayome",
   "anilistId": 194219,
-  "totalQuotes": 5,
-  "totalCharacters": 2,
-  "lastUpdated": "2026-12-09T09:34:37.675Z",
+  "totalQuotes": 6,
+  "totalCharacters": 3,
+  "lastUpdated": "2026-12-10T19:01:23.944Z",
   "quotes": [
     {
       "id": "quote_9219_1789907928966",
@@ -29,6 +29,11 @@
       "id": "quote_9295_1796808877675",
       "character": "Doukuu",
       "quote": "Lady Sarifi, I am to presume?"
+    },
+    {
+      "id": "quote_9314_1796929283944",
+      "character": "Touko",
+      "quote": "I fell in love with an ayakashi."
     }
   ]
 }

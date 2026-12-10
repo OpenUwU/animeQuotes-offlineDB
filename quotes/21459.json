@@ -1,8 +1,8 @@
 {
   "name": "My Hero Academia",
   "anilistId": 21459,
-  "totalQuotes": 15,
-  "totalCharacters": 7,
+  "totalQuotes": 16,
+  "totalCharacters": 8,
   "quotes": [
     {
       "id": "quote_2143_1755682142142",
@@ -78,7 +78,12 @@
       "id": "quote_9296_1796825164293",
       "character": "Izuku Midoriya",
       "quote": "Whatever you say All Might, I’ll step up to this challenge! As long as you’re by my side, I can do anything. That’s how I feel anyway."
+    },
+    {
+      "id": "quote_9328_1796932153736",
+      "character": "Iida Tenya",
+      "quote": "Wanting to do it and being suitable for it are different issues."
     }
   ],
-  "lastUpdated": "2026-12-09T14:06:04.293Z"
+  "lastUpdated": "2026-12-10T19:49:13.736Z"
 }

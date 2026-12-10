@@ -1,9 +1,9 @@
 {
   "name": "Tensei Shitara Slime Datta Ken",
   "anilistId": 101280,
-  "totalQuotes": 7,
-  "totalCharacters": 3,
-  "lastUpdated": "2026-12-09T09:34:16.409Z",
+  "totalQuotes": 9,
+  "totalCharacters": 5,
+  "lastUpdated": "2026-12-10T19:49:19.965Z",
   "quotes": [
     {
       "id": "quote_9208_1789907395940",
@@ -39,6 +39,16 @@
       "id": "quote_9294_1796808856409",
       "character": "Satoru Mikami",
       "quote": "If I happen to die because of this, get rid of my PC. Submerge it in the bathtub and make sure it's completely fried."
+    },
+    {
+      "id": "quote_9315_1796929290362",
+      "character": "Shizue Izawa",
+      "quote": "Would you… Let me rest inside you?"
+    },
+    {
+      "id": "quote_9330_1796932159965",
+      "character": "Diablo",
+      "quote": "Knowledge is the greatest weapon. Without it, you are just a beast waiting to be slaughtered."
     }
   ]
 }

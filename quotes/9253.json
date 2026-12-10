@@ -1,9 +1,9 @@
 {
   "name": "Steins;Gate",
   "anilistId": 9253,
-  "totalQuotes": 40,
-  "totalCharacters": 7,
-  "lastUpdated": "2026-09-30T20:28:23.020Z",
+  "totalQuotes": 41,
+  "totalCharacters": 8,
+  "lastUpdated": "2026-12-10T19:48:04.736Z",
   "quotes": [
     {
       "id": "quote_1615_1755682004332",
@@ -204,6 +204,11 @@
       "id": "quote_9269_1790800103020",
       "character": "Rintaro Okabe",
       "quote": "99% of perception that normal humans have are closed off. Those who don’t think of themselves are quite foolish beings."
+    },
+    {
+      "id": "quote_9327_1796932084736",
+      "character": "Meoka Kiryuu",
+      "quote": "When I realized, I was already on the roof of a building… I had come to hate everything. I was sick of sitting in my room holding my knees too. If nobody was going to notice or care if I died then… what’s the point in living?"
     }
   ]
 }

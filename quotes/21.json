@@ -1,9 +1,9 @@
 {
   "name": "ONE PIECE",
   "anilistId": 21,
-  "totalQuotes": 238,
-  "totalCharacters": 43,
-  "lastUpdated": "2026-12-10T11:42:21.312Z",
+  "totalQuotes": 240,
+  "totalCharacters": 45,
+  "lastUpdated": "2026-12-10T19:02:42.110Z",
   "quotes": [
     {
       "id": "quote_3083_1755663660339",
@@ -1194,6 +1194,16 @@
       "id": "quote_9302_1796902941311",
       "character": "Roronoa Zoro",
       "quote": "Only those who have suffered long, can see the light within the shadows."
+    },
+    {
+      "id": "quote_9318_1796929307791",
+      "character": "Aokiji",
+      "quote": "This thing called Justice…changes its shape depending on where you stand."
+    },
+    {
+      "id": "quote_9325_1796929362110",
+      "character": "Monkey D. Garp",
+      "quote": "I have nosympathyfor criminals but for my family, I do."
     }
   ]
 }

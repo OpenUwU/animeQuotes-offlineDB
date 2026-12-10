@@ -1,9 +1,9 @@
 {
   "name": "Hunter X Hunter",
   "anilistId": 136,
-  "totalQuotes": 37,
-  "totalCharacters": 17,
-  "lastUpdated": "2026-12-09T09:33:52.644Z",
+  "totalQuotes": 39,
+  "totalCharacters": 18,
+  "lastUpdated": "2026-12-10T19:49:15.314Z",
   "quotes": [
     {
       "id": "quote_887_1755663472986",
@@ -189,6 +189,16 @@
       "id": "quote_9293_1796808832644",
       "character": "Killua",
       "quote": "If I ignore a friend, I have the ability to help, wouldn’t I be betraying him?"
+    },
+    {
+      "id": "quote_9316_1796929298259",
+      "character": "Isaac Netero",
+      "quote": "You believe I cannot pray with a single arm? A prayer comes from the heart. If the heart achieves the correct form, it becomes emotions and emotions can be manifested."
+    },
+    {
+      "id": "quote_9329_1796932155314",
+      "character": "Biscuit Krueger",
+      "quote": "There are liars who only lie when there’s a reason to, and there are liars who also lie without a reason."
     }
   ]
 }

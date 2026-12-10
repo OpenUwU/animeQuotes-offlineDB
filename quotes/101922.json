@@ -1,9 +1,9 @@
 {
   "name": "Kimetsu no Yaiba",
   "anilistId": 101922,
-  "totalQuotes": 10,
+  "totalQuotes": 11,
   "totalCharacters": 7,
-  "lastUpdated": "2026-10-05T13:46:17.218Z",
+  "lastUpdated": "2026-12-10T19:01:44.588Z",
   "quotes": [
     {
       "id": "quote_9224_1789909370536",
@@ -54,6 +54,11 @@
       "id": "quote_9287_1791207977218",
       "character": "Zenitsu Agatsuma",
       "quote": "Don’t ever give up. Even if it’s painful, even if it’s agonizing, don’t try to take the easy way out."
+    },
+    {
+      "id": "quote_9317_1796929304588",
+      "character": "Muzan Kibutsuji",
+      "quote": "I am a perfect creature that is infinitely close to perfection."
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9313,
-  "totalAnime": 733,
-  "totalCharacters": 2330,
-  "lastUpdated": "2026-12-10T18:30:44.215Z",
+  "totalQuotes": 9330,
+  "totalAnime": 734,
+  "totalCharacters": 2340,
+  "lastUpdated": "2026-12-10T19:49:19.976Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -49,8 +49,8 @@
     {
       "name": "ONE PIECE",
       "anilistId": 21,
-      "totalQuotes": 238,
-      "totalCharacters": 43
+      "totalQuotes": 240,
+      "totalCharacters": 45
     },
     {
       "name": "School Rumble",
@@ -259,8 +259,8 @@
     {
       "name": "Hunter X Hunter",
       "anilistId": 136,
-      "totalQuotes": 37,
-      "totalCharacters": 17
+      "totalQuotes": 39,
+      "totalCharacters": 18
     },
     {
       "name": "Kannazuki no Miko",
@@ -2089,8 +2089,8 @@
     {
       "name": "Steins;Gate",
       "anilistId": 9253,
-      "totalQuotes": 40,
-      "totalCharacters": 7
+      "totalQuotes": 41,
+      "totalCharacters": 8
     },
     {
       "name": "Hanasaku Iroha",
@@ -3889,8 +3889,8 @@
     {
       "name": "My Hero Academia",
       "anilistId": 21459,
-      "totalQuotes": 15,
-      "totalCharacters": 7
+      "totalQuotes": 16,
+      "totalCharacters": 8
     },
     {
       "name": "Tanaka-kun wa Itsumo Kedaruge",
@@ -4111,8 +4111,8 @@
     {
       "name": "Tensei Shitara Slime Datta Ken",
       "anilistId": 101280,
-      "totalQuotes": 7,
-      "totalCharacters": 3
+      "totalQuotes": 9,
+      "totalCharacters": 5
     },
     {
       "name": "Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai",
@@ -4141,7 +4141,7 @@
     {
       "name": "Kimetsu no Yaiba",
       "anilistId": 101922,
-      "totalQuotes": 10,
+      "totalQuotes": 11,
       "totalCharacters": 7
     },
     {
@@ -4343,6 +4343,12 @@
       "totalCharacters": 2
     },
     {
+      "name": "Kusuriya no Hitorigoto",
+      "anilistId": 161645,
+      "totalQuotes": 7,
+      "totalCharacters": 2
+    },
+    {
       "name": "Final Fantasy IX",
       "anilistId": 169581,
       "totalQuotes": 1,
@@ -4381,8 +4387,8 @@
     {
       "name": "Oni no Hanayome",
       "anilistId": 194219,
-      "totalQuotes": 5,
-      "totalCharacters": 2
+      "totalQuotes": 6,
+      "totalCharacters": 3
     },
     {
       "name": "LIAR GAME",
