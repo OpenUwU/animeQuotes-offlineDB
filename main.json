@@ -65105,5 +65105,19 @@
     "quote": "From here on out, I will control the field with these eyes of mine!",
     "anime": "Blue Lock",
     "anilistId": 137822
+  },
+  {
+    "id": "quote_9302_1796902941311",
+    "character": "Roronoa Zoro",
+    "quote": "Only those who have suffered long, can see the light within the shadows.",
+    "anime": "ONE PIECE",
+    "anilistId": 21
+  },
+  {
+    "id": "quote_9303_1796902947529",
+    "character": "Raphtalia",
+    "quote": "I'll do it. I'll be the one to kill the person who killed my parents.",
+    "anime": "Tate no Yuusha no Nariagari",
+    "anilistId": 99263
   }
 ]

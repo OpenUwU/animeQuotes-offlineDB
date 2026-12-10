@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9301,
+  "totalQuotes": 9303,
   "totalAnime": 732,
-  "totalCharacters": 2324,
-  "lastUpdated": "2026-12-09T14:06:10.145Z",
+  "totalCharacters": 2325,
+  "lastUpdated": "2026-12-10T11:42:27.544Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -49,7 +49,7 @@
     {
       "name": "ONE PIECE",
       "anilistId": 21,
-      "totalQuotes": 237,
+      "totalQuotes": 238,
       "totalCharacters": 43
     },
     {
@@ -4075,8 +4075,8 @@
     {
       "name": "Tate no Yuusha no Nariagari",
       "anilistId": 99263,
-      "totalQuotes": 8,
-      "totalCharacters": 3
+      "totalQuotes": 9,
+      "totalCharacters": 4
     },
     {
       "name": "Takane to Hana",
