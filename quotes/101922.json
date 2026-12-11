@@ -1,9 +1,9 @@
 {
   "name": "Kimetsu no Yaiba",
   "anilistId": 101922,
-  "totalQuotes": 11,
+  "totalQuotes": 12,
   "totalCharacters": 7,
-  "lastUpdated": "2026-12-10T19:01:44.588Z",
+  "lastUpdated": "2026-12-11T10:52:37.370Z",
   "quotes": [
     {
       "id": "quote_9224_1789909370536",
@@ -59,6 +59,11 @@
       "id": "quote_9317_1796929304588",
       "character": "Muzan Kibutsuji",
       "quote": "I am a perfect creature that is infinitely close to perfection."
+    },
+    {
+      "id": "quote_9343_1796986357370",
+      "character": "Tanjiro Kamado",
+      "quote": "Don’t wimp out! Save him! Save him! Save him! Im not powerless anymore! Move!!"
     }
   ]
 }
