@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9344,
-  "totalAnime": 734,
-  "totalCharacters": 2346,
-  "lastUpdated": "2026-12-11T10:54:01.170Z",
+  "totalQuotes": 9354,
+  "totalAnime": 735,
+  "totalCharacters": 2352,
+  "lastUpdated": "2026-12-11T14:30:37.578Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -2089,7 +2089,7 @@
     {
       "name": "Steins;Gate",
       "anilistId": 9253,
-      "totalQuotes": 41,
+      "totalQuotes": 42,
       "totalCharacters": 8
     },
     {
@@ -3889,8 +3889,8 @@
     {
       "name": "My Hero Academia",
       "anilistId": 21459,
-      "totalQuotes": 17,
-      "totalCharacters": 8
+      "totalQuotes": 19,
+      "totalCharacters": 9
     },
     {
       "name": "Tanaka-kun wa Itsumo Kedaruge",
@@ -4049,6 +4049,12 @@
       "totalCharacters": 1
     },
     {
+      "name": "Black Clover",
+      "anilistId": 97940,
+      "totalQuotes": 5,
+      "totalCharacters": 3
+    },
+    {
       "name": "Suntory Minami Alps no Tennen Mizu",
       "anilistId": 97962,
       "totalQuotes": 5,
@@ -4117,8 +4123,8 @@
     {
       "name": "Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai",
       "anilistId": 101291,
-      "totalQuotes": 6,
-      "totalCharacters": 2
+      "totalQuotes": 7,
+      "totalCharacters": 3
     },
     {
       "name": "Vinland Saga",
@@ -4183,8 +4189,8 @@
     {
       "name": "Enen no Shouboutai",
       "anilistId": 105310,
-      "totalQuotes": 4,
-      "totalCharacters": 3
+      "totalQuotes": 5,
+      "totalCharacters": 4
     },
     {
       "name": "Eden*",

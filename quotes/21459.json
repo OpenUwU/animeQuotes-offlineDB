@@ -1,8 +1,8 @@
 {
   "name": "My Hero Academia",
   "anilistId": 21459,
-  "totalQuotes": 17,
-  "totalCharacters": 8,
+  "totalQuotes": 19,
+  "totalCharacters": 9,
   "quotes": [
     {
       "id": "quote_2143_1755682142142",
@@ -88,7 +88,17 @@
       "id": "quote_9331_1796979499217",
       "character": "Dabi",
       "quote": "You must’ve thought, As long as I face the future, I can be better! I can tell you’re at a loss for words, so here’s the answer! The past never dies! Get it yet!? Y’reap what you sow! Let’s tango, you and me- Enji Todoroki!! A dance with your son, here in hell!!"
+    },
+    {
+      "id": "quote_9345_1796999356346",
+      "character": "Shigaraki Tomura",
+      "quote": "Even if this hero society comes crashing down… even if I rise to rule the underworld… that weight in my heart is never gonna go away. It’s why I hate everything. Every living, breathing thing just rubs me the wrong way. So why not destroy it all? Why not destroy everything?"
+    },
+    {
+      "id": "quote_9351_1796999394141",
+      "character": "Rumi Usagiyama",
+      "quote": "I live every day of my life like there’s no tomorrow so that when my number’s up, I can check out with no regrets! No way this horde of zombies is gonna end Mirko the Hero."
     }
   ],
-  "lastUpdated": "2026-12-11T08:58:19.217Z"
+  "lastUpdated": "2026-12-11T14:29:54.141Z"
 }

@@ -1,9 +1,9 @@
 {
   "name": "Steins;Gate",
   "anilistId": 9253,
-  "totalQuotes": 41,
+  "totalQuotes": 42,
   "totalCharacters": 8,
-  "lastUpdated": "2026-12-10T19:48:04.736Z",
+  "lastUpdated": "2026-12-11T14:30:37.567Z",
   "quotes": [
     {
       "id": "quote_1615_1755682004332",
@@ -209,6 +209,11 @@
       "id": "quote_9327_1796932084736",
       "character": "Meoka Kiryuu",
       "quote": "When I realized, I was already on the roof of a building… I had come to hate everything. I was sick of sitting in my room holding my knees too. If nobody was going to notice or care if I died then… what’s the point in living?"
+    },
+    {
+      "id": "quote_9354_1796999437567",
+      "character": "Kurisu Makise",
+      "quote": "People’s feelings are memories that transcend time."
     }
   ]
 }

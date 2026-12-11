@@ -1,0 +1,34 @@
+{
+  "name": "Black Clover",
+  "anilistId": 97940,
+  "totalQuotes": 5,
+  "totalCharacters": 3,
+  "lastUpdated": "2026-12-11T14:29:39.691Z",
+  "quotes": [
+    {
+      "id": "quote_9346_1796999379691",
+      "character": "Fuegoleon Vermillion",
+      "quote": "Being weak is nothing to be ashamed of… Staying weak is!"
+    },
+    {
+      "id": "quote_9347_1796999379691",
+      "character": "Asta",
+      "quote": "My magic is never giving up!"
+    },
+    {
+      "id": "quote_9348_1796999379691",
+      "character": "Asta",
+      "quote": "I’ve been facing adversity from the day I was born! No matter how many of you there are, or what happens, I’ll overcome it all."
+    },
+    {
+      "id": "quote_9349_1796999379691",
+      "character": "Asta",
+      "quote": "Gravel may be gravel, but me? I’m gravel that shatters diamonds!"
+    },
+    {
+      "id": "quote_9350_1796999379691",
+      "character": "Vanessa Enoteca",
+      "quote": "When you can’t beat fate on your own, that’s when you rely on your friends and team."
+    }
+  ]
+}
