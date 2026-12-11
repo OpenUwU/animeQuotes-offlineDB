@@ -1,9 +1,9 @@
 {
   "name": "Attack on Titan",
   "anilistId": 16498,
-  "totalQuotes": 77,
-  "totalCharacters": 20,
-  "lastUpdated": "2026-02-28T13:56:16.732Z",
+  "totalQuotes": 83,
+  "totalCharacters": 21,
+  "lastUpdated": "2026-12-11T08:58:46.405Z",
   "quotes": [
     {
       "id": "quote_819_1755681815147",
@@ -389,6 +389,36 @@
       "id": "quote_3580_1772286976732",
       "character": "Armin Arlelt",
       "quote": "I don't like the terms \"\"good person\"\" or \"\"bad person\"\" because it's impossible to be entirely good to everyone or entirely bad to everyone. To some, you are a good person, while to others, you are a bad person."
+    },
+    {
+      "id": "quote_9333_1796979526405",
+      "character": "Armin Arlert",
+      "quote": "To surpass monsters, you must be willing to abandon your humanity."
+    },
+    {
+      "id": "quote_9334_1796979526405",
+      "character": "Armin Arlert",
+      "quote": "We’re going to explore the outside world someday, right? Far beyond these walls, there’s flaming water land made of ice, and fields of sand spread wide. It’s the world my parents wanted to go to."
+    },
+    {
+      "id": "quote_9335_1796979526405",
+      "character": "Armin Arlert",
+      "quote": "Willpower alone isn’t enough in battle."
+    },
+    {
+      "id": "quote_9336_1796979526405",
+      "character": "Armin Arlert",
+      "quote": "I don’t like the terms good person or bad person because it’s impossible to be entirely good to everyone, or entirely bad to everyone. To some, you are a good person, while to others you are a bad person."
+    },
+    {
+      "id": "quote_9337_1796979526405",
+      "character": "Armin Arlert",
+      "quote": "People are crazy for believing that these walls will protect us forever. Even though the walls have been intact for the past 100 years, there’s nothing that can guarantee they won’t be broken down today."
+    },
+    {
+      "id": "quote_9338_1796979526405",
+      "character": "Armin Arlert",
+      "quote": "I think there are times people have to die… even if I don’t like it."
     }
   ]
 }

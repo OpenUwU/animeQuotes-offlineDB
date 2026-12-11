@@ -1,9 +1,9 @@
 {
   "name": "Kaijuu 8-gou",
   "anilistId": 153288,
-  "totalQuotes": 6,
-  "totalCharacters": 2,
-  "lastUpdated": "2026-12-10T18:30:42.673Z",
+  "totalQuotes": 7,
+  "totalCharacters": 3,
+  "lastUpdated": "2026-12-11T08:59:30.121Z",
   "quotes": [
     {
       "id": "quote_9307_1796927442673",
@@ -34,6 +34,11 @@
       "id": "quote_9312_1796927442673",
       "character": "Kafka Hibino",
       "quote": "Do I have to give up? No… while there’s still a chance, I’ll… I’ll never be able to stand by her side…."
+    },
+    {
+      "id": "quote_9341_1796979570121",
+      "character": "Mina Ashiro",
+      "quote": "Kafka-kun… This is who I am right now."
     }
   ]
 }

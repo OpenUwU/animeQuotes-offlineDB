@@ -1,9 +1,9 @@
 {
   "name": "Re:ZERO -Starting Life in Another World-",
   "anilistId": 21355,
-  "totalQuotes": 16,
-  "totalCharacters": 4,
-  "lastUpdated": "2026-12-09T09:33:40.486Z",
+  "totalQuotes": 17,
+  "totalCharacters": 5,
+  "lastUpdated": "2026-12-11T08:59:20.803Z",
   "quotes": [
     {
       "id": "quote_72_1772286697762",
@@ -84,6 +84,11 @@
       "id": "quote_9292_1796808820486",
       "character": "Subaru Natsuki",
       "quote": "It's amazing that I can live like this and not feel ashamed."
+    },
+    {
+      "id": "quote_9339_1796979560803",
+      "character": "Roswaal L. Mathers",
+      "quote": "When those on top move, the people move. When the people move, things move."
     }
   ]
 }

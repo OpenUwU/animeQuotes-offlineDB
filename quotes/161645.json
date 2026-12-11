@@ -1,9 +1,9 @@
 {
   "name": "Kusuriya no Hitorigoto",
   "anilistId": 161645,
-  "totalQuotes": 7,
-  "totalCharacters": 2,
-  "lastUpdated": "2026-12-10T19:48:03.194Z",
+  "totalQuotes": 8,
+  "totalCharacters": 3,
+  "lastUpdated": "2026-12-11T08:59:27.036Z",
   "quotes": [
     {
       "id": "quote_9319_1796929354025",
@@ -39,6 +39,11 @@
       "id": "quote_9326_1796932083194",
       "character": "Jinshi",
       "quote": "I won't let what you fear come to pass. I swear it."
+    },
+    {
+      "id": "quote_9340_1796979567036",
+      "character": "Gyokuyou",
+      "quote": "If I said I was jealous of Concubine Fuyou, would I be a terrible woman?"
     }
   ]
 }

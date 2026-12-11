@@ -1,9 +1,9 @@
 {
   "name": "Jujutsu Kaisen",
   "anilistId": 113415,
-  "totalQuotes": 5,
-  "totalCharacters": 3,
-  "lastUpdated": "2026-09-20T12:31:10.512Z",
+  "totalQuotes": 6,
+  "totalCharacters": 4,
+  "lastUpdated": "2026-12-11T08:59:31.673Z",
   "quotes": [
     {
       "id": "quote_9214_1789907470512",
@@ -29,6 +29,11 @@
       "id": "quote_9218_1789907470512",
       "character": "Nobara Kugisaki",
       "quote": "I always get stuck with unfortunate circumstances."
+    },
+    {
+      "id": "quote_9342_1796979571673",
+      "character": "Satoru Gojo",
+      "quote": "It’ll be fine. I’m the strongest there is, after all."
     }
   ]
 }

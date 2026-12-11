@@ -1,7 +1,7 @@
 {
   "name": "My Hero Academia",
   "anilistId": 21459,
-  "totalQuotes": 16,
+  "totalQuotes": 17,
   "totalCharacters": 8,
   "quotes": [
     {
@@ -83,7 +83,12 @@
       "id": "quote_9328_1796932153736",
       "character": "Iida Tenya",
       "quote": "Wanting to do it and being suitable for it are different issues."
+    },
+    {
+      "id": "quote_9331_1796979499217",
+      "character": "Dabi",
+      "quote": "You must’ve thought, As long as I face the future, I can be better! I can tell you’re at a loss for words, so here’s the answer! The past never dies! Get it yet!? Y’reap what you sow! Let’s tango, you and me- Enji Todoroki!! A dance with your son, here in hell!!"
     }
   ],
-  "lastUpdated": "2026-12-10T19:49:13.736Z"
+  "lastUpdated": "2026-12-11T08:58:19.217Z"
 }

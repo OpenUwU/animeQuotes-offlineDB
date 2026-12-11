@@ -1,9 +1,9 @@
 {
   "name": "ONE PIECE",
   "anilistId": 21,
-  "totalQuotes": 240,
-  "totalCharacters": 45,
-  "lastUpdated": "2026-12-10T19:02:42.110Z",
+  "totalQuotes": 241,
+  "totalCharacters": 46,
+  "lastUpdated": "2026-12-11T08:58:34.460Z",
   "quotes": [
     {
       "id": "quote_3083_1755663660339",
@@ -1204,6 +1204,11 @@
       "id": "quote_9325_1796929362110",
       "character": "Monkey D. Garp",
       "quote": "I have nosympathyfor criminals but for my family, I do."
+    },
+    {
+      "id": "quote_9332_1796979514460",
+      "character": "Dracule Mihawk to Roronoa Zoro",
+      "quote": "Find yourself and your true world. Become stronger! No matter how long it takes, I will await you in my strongest form. Surpass this sword! Surpass me!"
     }
   ]
 }

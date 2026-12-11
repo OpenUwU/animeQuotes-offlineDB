@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9330,
+  "totalQuotes": 9342,
   "totalAnime": 734,
-  "totalCharacters": 2340,
-  "lastUpdated": "2026-12-10T19:49:19.976Z",
+  "totalCharacters": 2346,
+  "lastUpdated": "2026-12-11T08:59:31.692Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -49,8 +49,8 @@
     {
       "name": "ONE PIECE",
       "anilistId": 21,
-      "totalQuotes": 240,
-      "totalCharacters": 45
+      "totalQuotes": 241,
+      "totalCharacters": 46
     },
     {
       "name": "School Rumble",
@@ -2815,8 +2815,8 @@
     {
       "name": "Attack on Titan",
       "anilistId": 16498,
-      "totalQuotes": 77,
-      "totalCharacters": 20
+      "totalQuotes": 83,
+      "totalCharacters": 21
     },
     {
       "name": "Devil Survivor 2",
@@ -3835,8 +3835,8 @@
     {
       "name": "Re:ZERO -Starting Life in Another World-",
       "anilistId": 21355,
-      "totalQuotes": 16,
-      "totalCharacters": 4
+      "totalQuotes": 17,
+      "totalCharacters": 5
     },
     {
       "name": "Gate: Jieitai Kanochi nite Kaku Tatakaeri",
@@ -3889,7 +3889,7 @@
     {
       "name": "My Hero Academia",
       "anilistId": 21459,
-      "totalQuotes": 16,
+      "totalQuotes": 17,
       "totalCharacters": 8
     },
     {
@@ -4213,8 +4213,8 @@
     {
       "name": "Jujutsu Kaisen",
       "anilistId": 113415,
-      "totalQuotes": 5,
-      "totalCharacters": 3
+      "totalQuotes": 6,
+      "totalCharacters": 4
     },
     {
       "name": "Yaojing Zhongzhi Shouce",
@@ -4315,8 +4315,8 @@
     {
       "name": "Kaijuu 8-gou",
       "anilistId": 153288,
-      "totalQuotes": 6,
-      "totalCharacters": 2
+      "totalQuotes": 7,
+      "totalCharacters": 3
     },
     {
       "name": "Nanatsu no Taizai",
@@ -4345,8 +4345,8 @@
     {
       "name": "Kusuriya no Hitorigoto",
       "anilistId": 161645,
-      "totalQuotes": 7,
-      "totalCharacters": 2
+      "totalQuotes": 8,
+      "totalCharacters": 3
     },
     {
       "name": "Final Fantasy IX",
