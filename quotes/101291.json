@@ -1,9 +1,9 @@
 {
   "name": "Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai",
   "anilistId": 101291,
-  "totalQuotes": 8,
+  "totalQuotes": 9,
   "totalCharacters": 3,
-  "lastUpdated": "2026-12-12T10:02:52.939Z",
+  "lastUpdated": "2026-12-12T14:35:36.929Z",
   "quotes": [
     {
       "id": "quote_9276_1790928187510",
@@ -44,6 +44,11 @@
       "id": "quote_9355_1797069772939",
       "character": "Rio Futaba",
       "quote": "I was on the same train as Kunimi this morning… I'm just disgusted at myself for being happy when a guy with a girlfriend talked to me."
+    },
+    {
+      "id": "quote_9359_1797086136929",
+      "character": "Rio Futaba",
+      "quote": "Nothing less from you, Azusagawa. Such a rascal."
     }
   ]
 }

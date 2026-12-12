@@ -1,9 +1,9 @@
 {
   "name": "Hunter X Hunter",
   "anilistId": 136,
-  "totalQuotes": 39,
+  "totalQuotes": 40,
   "totalCharacters": 18,
-  "lastUpdated": "2026-12-10T19:49:15.314Z",
+  "lastUpdated": "2026-12-12T14:36:26.690Z",
   "quotes": [
     {
       "id": "quote_887_1755663472986",
@@ -199,6 +199,11 @@
       "id": "quote_9329_1796932155314",
       "character": "Biscuit Krueger",
       "quote": "There are liars who only lie when there’s a reason to, and there are liars who also lie without a reason."
+    },
+    {
+      "id": "quote_9360_1797086186690",
+      "character": "Gon Freecss",
+      "quote": "If you are lying it will be easy on my mind. I won’t have to show you any mercy. I can defeat you without hesitation."
     }
   ]
 }
