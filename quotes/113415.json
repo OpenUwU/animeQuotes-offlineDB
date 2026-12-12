@@ -1,9 +1,9 @@
 {
   "name": "Jujutsu Kaisen",
   "anilistId": 113415,
-  "totalQuotes": 6,
-  "totalCharacters": 4,
-  "lastUpdated": "2026-12-11T08:59:31.673Z",
+  "totalQuotes": 7,
+  "totalCharacters": 5,
+  "lastUpdated": "2026-12-12T10:04:20.894Z",
   "quotes": [
     {
       "id": "quote_9214_1789907470512",
@@ -34,6 +34,11 @@
       "id": "quote_9342_1796979571673",
       "character": "Satoru Gojo",
       "quote": "It’ll be fine. I’m the strongest there is, after all."
+    },
+    {
+      "id": "quote_9357_1797069860894",
+      "character": "Wasuke Itadori",
+      "quote": "Yuji, You’re a strong kid, so help people."
     }
   ]
 }

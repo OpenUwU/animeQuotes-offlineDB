@@ -1,9 +1,9 @@
 {
   "name": "Tokyo Revengers",
   "anilistId": 120120,
-  "totalQuotes": 8,
+  "totalQuotes": 9,
   "totalCharacters": 2,
-  "lastUpdated": "2026-12-10T18:30:44.205Z",
+  "lastUpdated": "2026-12-12T10:04:14.651Z",
   "quotes": [
     {
       "id": "quote_9255_1790530765337",
@@ -44,6 +44,11 @@
       "id": "quote_9313_1796927444205",
       "character": "Draken",
       "quote": "We’ll deal with our problems in our own world."
+    },
+    {
+      "id": "quote_9356_1797069854651",
+      "character": "Draken",
+      "quote": "There are times when you can’t give up."
     }
   ]
 }

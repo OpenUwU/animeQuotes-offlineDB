@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9354,
+  "totalQuotes": 9357,
   "totalAnime": 735,
-  "totalCharacters": 2352,
-  "lastUpdated": "2026-12-11T14:30:37.578Z",
+  "totalCharacters": 2353,
+  "lastUpdated": "2026-12-12T10:04:20.905Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -4123,7 +4123,7 @@
     {
       "name": "Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai",
       "anilistId": 101291,
-      "totalQuotes": 7,
+      "totalQuotes": 8,
       "totalCharacters": 3
     },
     {
@@ -4219,8 +4219,8 @@
     {
       "name": "Jujutsu Kaisen",
       "anilistId": 113415,
-      "totalQuotes": 6,
-      "totalCharacters": 4
+      "totalQuotes": 7,
+      "totalCharacters": 5
     },
     {
       "name": "Yaojing Zhongzhi Shouce",
@@ -4243,7 +4243,7 @@
     {
       "name": "Tokyo Revengers",
       "anilistId": 120120,
-      "totalQuotes": 8,
+      "totalQuotes": 9,
       "totalCharacters": 2
     },
     {
