@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9360,
+  "totalQuotes": 9363,
   "totalAnime": 735,
-  "totalCharacters": 2353,
-  "lastUpdated": "2026-12-12T14:36:26.700Z",
+  "totalCharacters": 2355,
+  "lastUpdated": "2026-12-13T12:44:28.980Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -49,8 +49,8 @@
     {
       "name": "ONE PIECE",
       "anilistId": 21,
-      "totalQuotes": 243,
-      "totalCharacters": 46
+      "totalQuotes": 244,
+      "totalCharacters": 47
     },
     {
       "name": "School Rumble",
@@ -4255,8 +4255,8 @@
     {
       "name": "Horimiya",
       "anilistId": 124080,
-      "totalQuotes": 7,
-      "totalCharacters": 3
+      "totalQuotes": 8,
+      "totalCharacters": 4
     },
     {
       "name": "Monster",
@@ -4285,7 +4285,7 @@
     {
       "name": "Blue Lock",
       "anilistId": 137822,
-      "totalQuotes": 6,
+      "totalQuotes": 7,
       "totalCharacters": 2
     },
     {

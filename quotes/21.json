@@ -1,9 +1,9 @@
 {
   "name": "ONE PIECE",
   "anilistId": 21,
-  "totalQuotes": 243,
-  "totalCharacters": 46,
-  "lastUpdated": "2026-12-12T14:34:56.194Z",
+  "totalQuotes": 244,
+  "totalCharacters": 47,
+  "lastUpdated": "2026-12-13T12:42:51.285Z",
   "quotes": [
     {
       "id": "quote_3083_1755663660339",
@@ -1219,6 +1219,11 @@
       "id": "quote_9358_1797086096194",
       "character": "Jinbe",
       "quote": "You can’t bring back what you’ve lost, think about what you have now!"
+    },
+    {
+      "id": "quote_9361_1797165771285",
+      "character": "Sengoku",
+      "quote": "Don’t try to find a reason for somebody’s love!"
     }
   ]
 }

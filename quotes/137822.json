@@ -1,9 +1,9 @@
 {
   "name": "Blue Lock",
   "anilistId": 137822,
-  "totalQuotes": 6,
+  "totalQuotes": 7,
   "totalCharacters": 2,
-  "lastUpdated": "2026-12-10T18:29:55.315Z",
+  "lastUpdated": "2026-12-13T12:44:28.953Z",
   "quotes": [
     {
       "id": "quote_9297_1796825170135",
@@ -34,6 +34,11 @@
       "id": "quote_9305_1796927395315",
       "character": "Rin Itoshi",
       "quote": "Friend or foe, you're all half-baked NPCs to me."
+    },
+    {
+      "id": "quote_9363_1797165868953",
+      "character": "Rin Itoshi",
+      "quote": "Losing in soccer means losing your reason to exist."
     }
   ]
 }

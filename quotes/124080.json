@@ -1,9 +1,9 @@
 {
   "name": "Horimiya",
   "anilistId": 124080,
-  "totalQuotes": 7,
-  "totalCharacters": 3,
-  "lastUpdated": "2026-12-10T18:29:46.033Z",
+  "totalQuotes": 8,
+  "totalCharacters": 4,
+  "lastUpdated": "2026-12-13T12:43:04.172Z",
   "quotes": [
     {
       "id": "quote_9243_1790277521074",
@@ -39,6 +39,11 @@
       "id": "quote_9304_1796927386033",
       "character": "Remi Ayasaki",
       "quote": "You look really cute, Sakura."
+    },
+    {
+      "id": "quote_9362_1797165784172",
+      "character": "Yuki Yoshikawa",
+      "quote": "I don't want to be just 'friends' with you. I want to be more."
     }
   ]
 }
