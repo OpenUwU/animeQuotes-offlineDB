@@ -1,9 +1,9 @@
 {
   "name": "Jujutsu Kaisen",
   "anilistId": 113415,
-  "totalQuotes": 8,
+  "totalQuotes": 9,
   "totalCharacters": 5,
-  "lastUpdated": "2026-12-14T08:31:49.263Z",
+  "lastUpdated": "2026-12-14T19:30:30.546Z",
   "quotes": [
     {
       "id": "quote_9214_1789907470512",
@@ -44,6 +44,11 @@
       "id": "quote_9368_1797237109263",
       "character": "Satoru Gojo",
       "quote": "You’re basically half a curse already."
+    },
+    {
+      "id": "quote_9381_1797276630546",
+      "character": "Satoru Gojo",
+      "quote": "Searching for someone to blame is just a pain."
     }
   ]
 }

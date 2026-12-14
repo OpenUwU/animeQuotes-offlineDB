@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9380,
+  "totalQuotes": 9384,
   "totalAnime": 736,
-  "totalCharacters": 2362,
-  "lastUpdated": "2026-12-14T18:30:02.524Z",
+  "totalCharacters": 2363,
+  "lastUpdated": "2026-12-14T19:31:30.288Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -49,7 +49,7 @@
     {
       "name": "ONE PIECE",
       "anilistId": 21,
-      "totalQuotes": 247,
+      "totalQuotes": 248,
       "totalCharacters": 48
     },
     {
@@ -4225,7 +4225,7 @@
     {
       "name": "Jujutsu Kaisen",
       "anilistId": 113415,
-      "totalQuotes": 8,
+      "totalQuotes": 9,
       "totalCharacters": 5
     },
     {
@@ -4357,8 +4357,8 @@
     {
       "name": "Kusuriya no Hitorigoto",
       "anilistId": 161645,
-      "totalQuotes": 8,
-      "totalCharacters": 3
+      "totalQuotes": 10,
+      "totalCharacters": 4
     },
     {
       "name": "Final Fantasy IX",

@@ -1,9 +1,9 @@
 {
   "name": "ONE PIECE",
   "anilistId": 21,
-  "totalQuotes": 247,
+  "totalQuotes": 248,
   "totalCharacters": 48,
-  "lastUpdated": "2026-12-14T18:12:19.660Z",
+  "lastUpdated": "2026-12-14T19:30:51.403Z",
   "quotes": [
     {
       "id": "quote_3083_1755663660339",
@@ -1239,6 +1239,11 @@
       "id": "quote_9370_1797271939659",
       "character": "Basil Hawkins",
       "quote": "I don’t need the cards to tell me that your strength is incredible."
+    },
+    {
+      "id": "quote_9382_1797276651403",
+      "character": "Nico Robin",
+      "quote": "Before the heart oftruth, there is no need for words."
     }
   ]
 }

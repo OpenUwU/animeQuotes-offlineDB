@@ -1,9 +1,9 @@
 {
   "name": "Kusuriya no Hitorigoto",
   "anilistId": 161645,
-  "totalQuotes": 8,
-  "totalCharacters": 3,
-  "lastUpdated": "2026-12-11T08:59:27.036Z",
+  "totalQuotes": 10,
+  "totalCharacters": 4,
+  "lastUpdated": "2026-12-14T19:31:30.263Z",
   "quotes": [
     {
       "id": "quote_9319_1796929354025",
@@ -44,6 +44,16 @@
       "id": "quote_9340_1796979567036",
       "character": "Gyokuyou",
       "quote": "If I said I was jealous of Concubine Fuyou, would I be a terrible woman?"
+    },
+    {
+      "id": "quote_9383_1797276681419",
+      "character": "Gyokuyou",
+      "quote": "Yes, she wants to meet you, Maomao."
+    },
+    {
+      "id": "quote_9384_1797276690263",
+      "character": "Lakan",
+      "quote": "Wait for me, Maomao!! Daddy's coming to rescue you!!"
     }
   ]
 }
