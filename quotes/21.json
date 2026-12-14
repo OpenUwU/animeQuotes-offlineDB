@@ -1,9 +1,9 @@
 {
   "name": "ONE PIECE",
   "anilistId": 21,
-  "totalQuotes": 246,
-  "totalCharacters": 47,
-  "lastUpdated": "2026-12-14T08:31:27.067Z",
+  "totalQuotes": 247,
+  "totalCharacters": 48,
+  "lastUpdated": "2026-12-14T18:12:19.660Z",
   "quotes": [
     {
       "id": "quote_3083_1755663660339",
@@ -1234,6 +1234,11 @@
       "id": "quote_9366_1797237087067",
       "character": "Monkey D. Luffy",
       "quote": "I have Nakama who are not strong… But I still want them to be with me! So I have to be stronger than anybody else… or else I’ll lose them all!"
+    },
+    {
+      "id": "quote_9370_1797271939659",
+      "character": "Basil Hawkins",
+      "quote": "I don’t need the cards to tell me that your strength is incredible."
     }
   ]
 }

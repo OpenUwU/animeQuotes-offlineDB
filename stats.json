@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9368,
-  "totalAnime": 735,
-  "totalCharacters": 2356,
-  "lastUpdated": "2026-12-14T08:31:49.272Z",
+  "totalQuotes": 9376,
+  "totalAnime": 736,
+  "totalCharacters": 2361,
+  "lastUpdated": "2026-12-14T18:13:11.442Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -49,8 +49,8 @@
     {
       "name": "ONE PIECE",
       "anilistId": 21,
-      "totalQuotes": 246,
-      "totalCharacters": 47
+      "totalQuotes": 247,
+      "totalCharacters": 48
     },
     {
       "name": "School Rumble",
@@ -3889,8 +3889,8 @@
     {
       "name": "My Hero Academia",
       "anilistId": 21459,
-      "totalQuotes": 19,
-      "totalCharacters": 9
+      "totalQuotes": 20,
+      "totalCharacters": 10
     },
     {
       "name": "Tanaka-kun wa Itsumo Kedaruge",
@@ -4193,6 +4193,12 @@
       "totalCharacters": 4
     },
     {
+      "name": "Dr. STONE",
+      "anilistId": 105333,
+      "totalQuotes": 5,
+      "totalCharacters": 2
+    },
+    {
       "name": "Eden*",
       "anilistId": 109217,
       "totalQuotes": 6,
@@ -4315,8 +4321,8 @@
     {
       "name": "Ore dake Level Up na Ken",
       "anilistId": 151807,
-      "totalQuotes": 5,
-      "totalCharacters": 2
+      "totalQuotes": 6,
+      "totalCharacters": 3
     },
     {
       "name": "Kaijuu 8-gou",

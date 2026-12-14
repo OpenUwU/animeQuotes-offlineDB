@@ -1,9 +1,9 @@
 {
   "name": "Ore dake Level Up na Ken",
   "anilistId": 151807,
-  "totalQuotes": 5,
-  "totalCharacters": 2,
-  "lastUpdated": "2026-09-27T20:03:25.681Z",
+  "totalQuotes": 6,
+  "totalCharacters": 3,
+  "lastUpdated": "2026-12-14T18:11:55.771Z",
   "quotes": [
     {
       "id": "quote_9262_1790539405681",
@@ -29,6 +29,11 @@
       "id": "quote_9266_1790539405681",
       "character": "Sung Jinwoo",
       "quote": "If you guys are hunters, I'm saying you should be ready to become hunted."
+    },
+    {
+      "id": "quote_9369_1797271915771",
+      "character": "Kang Taeshik",
+      "quote": "If you gaze long into an abyss, the abyss also gazes into you."
     }
   ]
 }
