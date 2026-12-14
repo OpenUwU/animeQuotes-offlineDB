@@ -1,9 +1,9 @@
 {
   "name": "Kaijuu 8-gou",
   "anilistId": 153288,
-  "totalQuotes": 7,
+  "totalQuotes": 8,
   "totalCharacters": 3,
-  "lastUpdated": "2026-12-11T08:59:30.121Z",
+  "lastUpdated": "2026-12-14T08:31:28.542Z",
   "quotes": [
     {
       "id": "quote_9307_1796927442673",
@@ -39,6 +39,11 @@
       "id": "quote_9341_1796979570121",
       "character": "Mina Ashiro",
       "quote": "Kafka-kun… This is who I am right now."
+    },
+    {
+      "id": "quote_9367_1797237088542",
+      "character": "Kafka Hibino",
+      "quote": "I’ll do everything I can, no matter what it is, until I reach Mina’s side."
     }
   ]
 }

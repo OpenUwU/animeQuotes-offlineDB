@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9363,
+  "totalQuotes": 9368,
   "totalAnime": 735,
-  "totalCharacters": 2355,
-  "lastUpdated": "2026-12-13T12:44:28.980Z",
+  "totalCharacters": 2356,
+  "lastUpdated": "2026-12-14T08:31:49.272Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -49,7 +49,7 @@
     {
       "name": "ONE PIECE",
       "anilistId": 21,
-      "totalQuotes": 244,
+      "totalQuotes": 246,
       "totalCharacters": 47
     },
     {
@@ -4219,7 +4219,7 @@
     {
       "name": "Jujutsu Kaisen",
       "anilistId": 113415,
-      "totalQuotes": 7,
+      "totalQuotes": 8,
       "totalCharacters": 5
     },
     {
@@ -4243,8 +4243,8 @@
     {
       "name": "Tokyo Revengers",
       "anilistId": 120120,
-      "totalQuotes": 9,
-      "totalCharacters": 2
+      "totalQuotes": 10,
+      "totalCharacters": 3
     },
     {
       "name": "Subarashiki Kono Sekai",
@@ -4321,7 +4321,7 @@
     {
       "name": "Kaijuu 8-gou",
       "anilistId": 153288,
-      "totalQuotes": 7,
+      "totalQuotes": 8,
       "totalCharacters": 3
     },
     {

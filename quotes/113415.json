@@ -1,9 +1,9 @@
 {
   "name": "Jujutsu Kaisen",
   "anilistId": 113415,
-  "totalQuotes": 7,
+  "totalQuotes": 8,
   "totalCharacters": 5,
-  "lastUpdated": "2026-12-12T10:04:20.894Z",
+  "lastUpdated": "2026-12-14T08:31:49.263Z",
   "quotes": [
     {
       "id": "quote_9214_1789907470512",
@@ -39,6 +39,11 @@
       "id": "quote_9357_1797069860894",
       "character": "Wasuke Itadori",
       "quote": "Yuji, You’re a strong kid, so help people."
+    },
+    {
+      "id": "quote_9368_1797237109263",
+      "character": "Satoru Gojo",
+      "quote": "You’re basically half a curse already."
     }
   ]
 }

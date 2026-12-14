@@ -1,9 +1,9 @@
 {
   "name": "ONE PIECE",
   "anilistId": 21,
-  "totalQuotes": 244,
+  "totalQuotes": 246,
   "totalCharacters": 47,
-  "lastUpdated": "2026-12-13T12:42:51.285Z",
+  "lastUpdated": "2026-12-14T08:31:27.067Z",
   "quotes": [
     {
       "id": "quote_3083_1755663660339",
@@ -1224,6 +1224,16 @@
       "id": "quote_9361_1797165771285",
       "character": "Sengoku",
       "quote": "Don’t try to find a reason for somebody’s love!"
+    },
+    {
+      "id": "quote_9364_1797237046977",
+      "character": "Roronoa Zoro",
+      "quote": "The fact that you can fight better as a giraffe… and the fact that you can use four swords… are all completely irrelevant… when you’re FACING ME!"
+    },
+    {
+      "id": "quote_9366_1797237087067",
+      "character": "Monkey D. Luffy",
+      "quote": "I have Nakama who are not strong… But I still want them to be with me! So I have to be stronger than anybody else… or else I’ll lose them all!"
     }
   ]
 }
