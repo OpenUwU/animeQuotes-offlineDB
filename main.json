@@ -65630,5 +65630,33 @@
     "quote": "There’s nothing you can’t do if you try.",
     "anime": "Dr. STONE",
     "anilistId": 105333
+  },
+  {
+    "id": "quote_9377_1797272911594",
+    "character": "Leorio Paladiknight",
+    "quote": "He’s my buddy, my friend. But it wasn’t until recently that I realized that.",
+    "anime": "HUNTER×HUNTER",
+    "anilistId": 136
+  },
+  {
+    "id": "quote_9378_1797272965798",
+    "character": "Izuku Midoriya",
+    "quote": "I have to work harder than anyone else to make it! I’ll never catch up otherwise… I want be like you… Like you! The strongest hero.",
+    "anime": "Boku no Hero Academia",
+    "anilistId": 21459
+  },
+  {
+    "id": "quote_9379_1797272997903",
+    "character": "Armin Arlert",
+    "quote": "Everyone can make a choice after they have learned what it will result in. It is so easy to say we should have done it this way afterwards. But you can’t know what your choice will result in before actually choosing.",
+    "anime": "Shingeki no Kyojin",
+    "anilistId": 16498
+  },
+  {
+    "id": "quote_9380_1797273002500",
+    "character": "Hibana",
+    "quote": "How can you call yourself a hero like this? Let me open your eyes and show you how pathetic you are.",
+    "anime": "Enen no Shouboutai",
+    "anilistId": 105310
   }
 ]

@@ -1,9 +1,9 @@
 {
   "name": "Attack on Titan",
   "anilistId": 16498,
-  "totalQuotes": 83,
+  "totalQuotes": 84,
   "totalCharacters": 21,
-  "lastUpdated": "2026-12-11T08:58:46.405Z",
+  "lastUpdated": "2026-12-14T18:29:57.903Z",
   "quotes": [
     {
       "id": "quote_819_1755681815147",
@@ -419,6 +419,11 @@
       "id": "quote_9338_1796979526405",
       "character": "Armin Arlert",
       "quote": "I think there are times people have to die… even if I don’t like it."
+    },
+    {
+      "id": "quote_9379_1797272997903",
+      "character": "Armin Arlert",
+      "quote": "Everyone can make a choice after they have learned what it will result in. It is so easy to say we should have done it this way afterwards. But you can’t know what your choice will result in before actually choosing."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "name": "My Hero Academia",
   "anilistId": 21459,
-  "totalQuotes": 20,
+  "totalQuotes": 21,
   "totalCharacters": 10,
   "quotes": [
     {
@@ -103,7 +103,12 @@
       "id": "quote_9371_1797271983572",
       "character": "Sorahiko Torino",
       "quote": "I have to get stronger quickly’, you say. It’s true. Time is not on your side—nor on your enemies’. And they won’t wait for you to get stronger."
+    },
+    {
+      "id": "quote_9378_1797272965798",
+      "character": "Izuku Midoriya",
+      "quote": "I have to work harder than anyone else to make it! I’ll never catch up otherwise… I want be like you… Like you! The strongest hero."
     }
   ],
-  "lastUpdated": "2026-12-14T18:13:03.572Z"
+  "lastUpdated": "2026-12-14T18:29:25.798Z"
 }

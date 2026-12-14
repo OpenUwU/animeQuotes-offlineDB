@@ -1,9 +1,9 @@
 {
   "name": "Hunter X Hunter",
   "anilistId": 136,
-  "totalQuotes": 40,
+  "totalQuotes": 41,
   "totalCharacters": 18,
-  "lastUpdated": "2026-12-12T14:36:26.690Z",
+  "lastUpdated": "2026-12-14T18:28:31.594Z",
   "quotes": [
     {
       "id": "quote_887_1755663472986",
@@ -204,6 +204,11 @@
       "id": "quote_9360_1797086186690",
       "character": "Gon Freecss",
       "quote": "If you are lying it will be easy on my mind. I won’t have to show you any mercy. I can defeat you without hesitation."
+    },
+    {
+      "id": "quote_9377_1797272911594",
+      "character": "Leorio Paladiknight",
+      "quote": "He’s my buddy, my friend. But it wasn’t until recently that I realized that."
     }
   ]
 }

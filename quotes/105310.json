@@ -1,9 +1,9 @@
 {
   "name": "Enen no Shouboutai",
   "anilistId": 105310,
-  "totalQuotes": 5,
-  "totalCharacters": 4,
-  "lastUpdated": "2026-12-11T14:30:23.972Z",
+  "totalQuotes": 6,
+  "totalCharacters": 5,
+  "lastUpdated": "2026-12-14T18:30:02.501Z",
   "quotes": [
     {
       "id": "quote_9229_1789909670320",
@@ -29,6 +29,11 @@
       "id": "quote_9353_1796999423972",
       "character": "Arthur Boyle",
       "quote": "Everyone is equal before the round table. Don't sweat it."
+    },
+    {
+      "id": "quote_9380_1797273002500",
+      "character": "Hibana",
+      "quote": "How can you call yourself a hero like this? Let me open your eyes and show you how pathetic you are."
     }
   ]
 }

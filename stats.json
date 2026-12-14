@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9376,
+  "totalQuotes": 9380,
   "totalAnime": 736,
-  "totalCharacters": 2361,
-  "lastUpdated": "2026-12-14T18:13:11.442Z",
+  "totalCharacters": 2362,
+  "lastUpdated": "2026-12-14T18:30:02.524Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -259,7 +259,7 @@
     {
       "name": "Hunter X Hunter",
       "anilistId": 136,
-      "totalQuotes": 40,
+      "totalQuotes": 41,
       "totalCharacters": 18
     },
     {
@@ -2815,7 +2815,7 @@
     {
       "name": "Attack on Titan",
       "anilistId": 16498,
-      "totalQuotes": 83,
+      "totalQuotes": 84,
       "totalCharacters": 21
     },
     {
@@ -3889,7 +3889,7 @@
     {
       "name": "My Hero Academia",
       "anilistId": 21459,
-      "totalQuotes": 20,
+      "totalQuotes": 21,
       "totalCharacters": 10
     },
     {
@@ -4189,8 +4189,8 @@
     {
       "name": "Enen no Shouboutai",
       "anilistId": 105310,
-      "totalQuotes": 5,
-      "totalCharacters": 4
+      "totalQuotes": 6,
+      "totalCharacters": 5
     },
     {
       "name": "Dr. STONE",
