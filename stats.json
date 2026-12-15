@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9384,
+  "totalQuotes": 9387,
   "totalAnime": 736,
-  "totalCharacters": 2363,
-  "lastUpdated": "2026-12-14T19:31:30.288Z",
+  "totalCharacters": 2364,
+  "lastUpdated": "2026-12-15T12:02:30.671Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -49,7 +49,7 @@
     {
       "name": "ONE PIECE",
       "anilistId": 21,
-      "totalQuotes": 248,
+      "totalQuotes": 249,
       "totalCharacters": 48
     },
     {
@@ -2089,7 +2089,7 @@
     {
       "name": "Steins;Gate",
       "anilistId": 9253,
-      "totalQuotes": 42,
+      "totalQuotes": 43,
       "totalCharacters": 8
     },
     {
@@ -4297,8 +4297,8 @@
     {
       "name": "SPY×FAMILY",
       "anilistId": 140960,
-      "totalQuotes": 6,
-      "totalCharacters": 3
+      "totalQuotes": 7,
+      "totalCharacters": 4
     },
     {
       "name": "Shiki",

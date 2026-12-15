@@ -1,9 +1,9 @@
 {
   "name": "Steins;Gate",
   "anilistId": 9253,
-  "totalQuotes": 42,
+  "totalQuotes": 43,
   "totalCharacters": 8,
-  "lastUpdated": "2026-12-11T14:30:37.567Z",
+  "lastUpdated": "2026-12-15T11:58:44.885Z",
   "quotes": [
     {
       "id": "quote_1615_1755682004332",
@@ -214,6 +214,11 @@
       "id": "quote_9354_1796999437567",
       "character": "Kurisu Makise",
       "quote": "People’s feelings are memories that transcend time."
+    },
+    {
+      "id": "quote_9386_1797335924885",
+      "character": "Rintaro Okabe",
+      "quote": "You must not change the past, once it’s been established."
     }
   ]
 }

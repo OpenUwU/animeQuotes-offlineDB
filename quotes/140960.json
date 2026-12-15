@@ -1,9 +1,9 @@
 {
   "name": "SPY×FAMILY",
   "anilistId": 140960,
-  "totalQuotes": 6,
-  "totalCharacters": 3,
-  "lastUpdated": "2026-09-25T17:02:06.059Z",
+  "totalQuotes": 7,
+  "totalCharacters": 4,
+  "lastUpdated": "2026-12-15T11:58:04.278Z",
   "quotes": [
     {
       "id": "quote_9249_1790355726059",
@@ -34,6 +34,11 @@
       "id": "quote_9254_1790355726059",
       "character": "Yor Forger",
       "quote": "I apologize for the intrusion, but…may I have the honor of taking your life?"
+    },
+    {
+      "id": "quote_9385_1797335884277",
+      "character": "Anya Forger",
+      "quote": "Papa is the world's biggest liar. But… he's a cool liar."
     }
   ]
 }

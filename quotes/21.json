@@ -1,9 +1,9 @@
 {
   "name": "ONE PIECE",
   "anilistId": 21,
-  "totalQuotes": 248,
+  "totalQuotes": 249,
   "totalCharacters": 48,
-  "lastUpdated": "2026-12-14T19:30:51.403Z",
+  "lastUpdated": "2026-12-15T12:02:30.634Z",
   "quotes": [
     {
       "id": "quote_3083_1755663660339",
@@ -1244,6 +1244,11 @@
       "id": "quote_9382_1797276651403",
       "character": "Nico Robin",
       "quote": "Before the heart oftruth, there is no need for words."
+    },
+    {
+      "id": "quote_9387_1797336150634",
+      "character": "Monkey D. Luffy",
+      "quote": "You want to keep everyone from dying? That’s naive. It’s war, people die."
     }
   ]
 }
