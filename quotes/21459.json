@@ -1,7 +1,7 @@
 {
   "name": "My Hero Academia",
   "anilistId": 21459,
-  "totalQuotes": 21,
+  "totalQuotes": 22,
   "totalCharacters": 10,
   "quotes": [
     {
@@ -108,7 +108,12 @@
       "id": "quote_9378_1797272965798",
       "character": "Izuku Midoriya",
       "quote": "I have to work harder than anyone else to make it! I’ll never catch up otherwise… I want be like you… Like you! The strongest hero."
+    },
+    {
+      "id": "quote_9390_1797422459389",
+      "character": "Izuku Midoriya",
+      "quote": "When the enemy becomes certain of their victory, that will be our chance."
     }
   ],
-  "lastUpdated": "2026-12-14T18:29:25.798Z"
+  "lastUpdated": "2026-12-16T12:00:59.389Z"
 }

@@ -1,9 +1,9 @@
 {
   "name": "ONE PIECE",
   "anilistId": 21,
-  "totalQuotes": 249,
+  "totalQuotes": 250,
   "totalCharacters": 48,
-  "lastUpdated": "2026-12-15T12:02:30.634Z",
+  "lastUpdated": "2026-12-16T12:00:47.116Z",
   "quotes": [
     {
       "id": "quote_3083_1755663660339",
@@ -1249,6 +1249,11 @@
       "id": "quote_9387_1797336150634",
       "character": "Monkey D. Luffy",
       "quote": "You want to keep everyone from dying? That’s naive. It’s war, people die."
+    },
+    {
+      "id": "quote_9389_1797422447116",
+      "character": "Monkey D. Luffy",
+      "quote": "It’s not like “thanks” are something I can eat."
     }
   ]
 }

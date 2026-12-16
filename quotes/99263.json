@@ -1,9 +1,9 @@
 {
   "name": "Tate no Yuusha no Nariagari",
   "anilistId": 99263,
-  "totalQuotes": 9,
-  "totalCharacters": 4,
-  "lastUpdated": "2026-12-10T11:42:27.529Z",
+  "totalQuotes": 10,
+  "totalCharacters": 5,
+  "lastUpdated": "2026-12-16T12:00:34.220Z",
   "quotes": [
     {
       "id": "quote_9233_1789909676937",
@@ -49,6 +49,11 @@
       "id": "quote_9303_1796902947529",
       "character": "Raphtalia",
       "quote": "I'll do it. I'll be the one to kill the person who killed my parents."
+    },
+    {
+      "id": "quote_9388_1797422434220",
+      "character": "Erhard",
+      "quote": "The Shield Hero is the only one who actually fights for the people. The others just play at being heroes."
     }
   ]
 }

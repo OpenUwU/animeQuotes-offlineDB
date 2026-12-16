@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9387,
-  "totalAnime": 736,
-  "totalCharacters": 2364,
-  "lastUpdated": "2026-12-15T12:02:30.671Z",
+  "totalQuotes": 9396,
+  "totalAnime": 737,
+  "totalCharacters": 2367,
+  "lastUpdated": "2026-12-16T12:01:42.817Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -49,7 +49,7 @@
     {
       "name": "ONE PIECE",
       "anilistId": 21,
-      "totalQuotes": 249,
+      "totalQuotes": 250,
       "totalCharacters": 48
     },
     {
@@ -3647,6 +3647,12 @@
       "totalCharacters": 1
     },
     {
+      "name": "Haikyuu!! 2nd Season",
+      "anilistId": 20992,
+      "totalQuotes": 5,
+      "totalCharacters": 5
+    },
+    {
       "name": "Gate",
       "anilistId": 20994,
       "totalQuotes": 18,
@@ -3889,7 +3895,7 @@
     {
       "name": "My Hero Academia",
       "anilistId": 21459,
-      "totalQuotes": 21,
+      "totalQuotes": 22,
       "totalCharacters": 10
     },
     {
@@ -4081,8 +4087,8 @@
     {
       "name": "Tate no Yuusha no Nariagari",
       "anilistId": 99263,
-      "totalQuotes": 9,
-      "totalCharacters": 4
+      "totalQuotes": 10,
+      "totalCharacters": 5
     },
     {
       "name": "Takane to Hana",
@@ -4195,8 +4201,8 @@
     {
       "name": "Dr. STONE",
       "anilistId": 105333,
-      "totalQuotes": 5,
-      "totalCharacters": 2
+      "totalQuotes": 6,
+      "totalCharacters": 3
     },
     {
       "name": "Eden*",

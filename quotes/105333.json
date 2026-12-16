@@ -1,9 +1,9 @@
 {
   "name": "Dr. STONE",
   "anilistId": 105333,
-  "totalQuotes": 5,
-  "totalCharacters": 2,
-  "lastUpdated": "2026-12-14T18:13:11.421Z",
+  "totalQuotes": 6,
+  "totalCharacters": 3,
+  "lastUpdated": "2026-12-16T12:01:42.808Z",
   "quotes": [
     {
       "id": "quote_9372_1797271991421",
@@ -29,6 +29,11 @@
       "id": "quote_9376_1797271991421",
       "character": "Senku Ishigami",
       "quote": "There’s nothing you can’t do if you try."
+    },
+    {
+      "id": "quote_9396_1797422502808",
+      "character": "Tsukasa Shishio",
+      "quote": "I’ll promise you one thing: you two will never be in danger again."
     }
   ]
 }
