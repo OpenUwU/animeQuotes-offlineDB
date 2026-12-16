@@ -1,9 +1,9 @@
 {
   "name": "Jujutsu Kaisen",
   "anilistId": 113415,
-  "totalQuotes": 9,
+  "totalQuotes": 10,
   "totalCharacters": 5,
-  "lastUpdated": "2026-12-14T19:30:30.546Z",
+  "lastUpdated": "2026-12-16T13:03:38.666Z",
   "quotes": [
     {
       "id": "quote_9214_1789907470512",
@@ -49,6 +49,11 @@
       "id": "quote_9381_1797276630546",
       "character": "Satoru Gojo",
       "quote": "Searching for someone to blame is just a pain."
+    },
+    {
+      "id": "quote_9397_1797426218666",
+      "character": "Satoru Gojo",
+      "quote": "I’ve always been a nice guy who cares for my students."
     }
   ]
 }

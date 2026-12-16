@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9396,
+  "totalQuotes": 9400,
   "totalAnime": 737,
-  "totalCharacters": 2367,
-  "lastUpdated": "2026-12-16T12:01:42.817Z",
+  "totalCharacters": 2368,
+  "lastUpdated": "2026-12-16T13:04:14.357Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -49,7 +49,7 @@
     {
       "name": "ONE PIECE",
       "anilistId": 21,
-      "totalQuotes": 250,
+      "totalQuotes": 251,
       "totalCharacters": 48
     },
     {
@@ -3895,8 +3895,8 @@
     {
       "name": "My Hero Academia",
       "anilistId": 21459,
-      "totalQuotes": 22,
-      "totalCharacters": 10
+      "totalQuotes": 23,
+      "totalCharacters": 11
     },
     {
       "name": "Tanaka-kun wa Itsumo Kedaruge",
@@ -4231,7 +4231,7 @@
     {
       "name": "Jujutsu Kaisen",
       "anilistId": 113415,
-      "totalQuotes": 9,
+      "totalQuotes": 10,
       "totalCharacters": 5
     },
     {
@@ -4285,7 +4285,7 @@
     {
       "name": "Chainsaw Man",
       "anilistId": 127230,
-      "totalQuotes": 6,
+      "totalQuotes": 7,
       "totalCharacters": 5
     },
     {

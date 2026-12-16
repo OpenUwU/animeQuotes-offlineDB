@@ -1,9 +1,9 @@
 {
   "name": "ONE PIECE",
   "anilistId": 21,
-  "totalQuotes": 250,
+  "totalQuotes": 251,
   "totalCharacters": 48,
-  "lastUpdated": "2026-12-16T12:00:47.116Z",
+  "lastUpdated": "2026-12-16T13:04:03.417Z",
   "quotes": [
     {
       "id": "quote_3083_1755663660339",
@@ -1254,6 +1254,11 @@
       "id": "quote_9389_1797422447116",
       "character": "Monkey D. Luffy",
       "quote": "It’s not like “thanks” are something I can eat."
+    },
+    {
+      "id": "quote_9399_1797426243417",
+      "character": "Monkey D. Luffy",
+      "quote": "Power isn’t determined by your size, but the size of your heart anddreams."
     }
   ]
 }
