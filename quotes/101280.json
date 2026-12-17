@@ -1,9 +1,9 @@
 {
   "name": "Tensei Shitara Slime Datta Ken",
   "anilistId": 101280,
-  "totalQuotes": 9,
-  "totalCharacters": 5,
-  "lastUpdated": "2026-12-10T19:49:19.965Z",
+  "totalQuotes": 10,
+  "totalCharacters": 6,
+  "lastUpdated": "2026-12-17T20:09:53.519Z",
   "quotes": [
     {
       "id": "quote_9208_1789907395940",
@@ -49,6 +49,11 @@
       "id": "quote_9330_1796932159965",
       "character": "Diablo",
       "quote": "Knowledge is the greatest weapon. Without it, you are just a beast waiting to be slaughtered."
+    },
+    {
+      "id": "quote_9404_1797538193519",
+      "character": "Hakuro",
+      "quote": "To live is to struggle. To struggle is to grow. And to grow is to become something more than you were yesterday."
     }
   ]
 }

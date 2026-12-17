@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9403,
+  "totalQuotes": 9404,
   "totalAnime": 737,
-  "totalCharacters": 2370,
-  "lastUpdated": "2026-12-17T15:24:34.732Z",
+  "totalCharacters": 2371,
+  "lastUpdated": "2026-12-17T20:09:53.541Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -4123,8 +4123,8 @@
     {
       "name": "Tensei Shitara Slime Datta Ken",
       "anilistId": 101280,
-      "totalQuotes": 9,
-      "totalCharacters": 5
+      "totalQuotes": 10,
+      "totalCharacters": 6
     },
     {
       "name": "Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai",
