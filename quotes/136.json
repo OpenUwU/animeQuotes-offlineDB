@@ -1,9 +1,9 @@
 {
   "name": "Hunter X Hunter",
   "anilistId": 136,
-  "totalQuotes": 41,
-  "totalCharacters": 18,
-  "lastUpdated": "2026-12-14T18:28:31.594Z",
+  "totalQuotes": 42,
+  "totalCharacters": 19,
+  "lastUpdated": "2026-12-17T15:23:12.977Z",
   "quotes": [
     {
       "id": "quote_887_1755663472986",
@@ -209,6 +209,11 @@
       "id": "quote_9377_1797272911594",
       "character": "Leorio Paladiknight",
       "quote": "He’s my buddy, my friend. But it wasn’t until recently that I realized that."
+    },
+    {
+      "id": "quote_9402_1797520992977",
+      "character": "Kite",
+      "quote": "Those who call themselves hunters always get their prey."
     }
   ]
 }

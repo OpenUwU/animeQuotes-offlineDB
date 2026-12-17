@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9400,
+  "totalQuotes": 9403,
   "totalAnime": 737,
-  "totalCharacters": 2368,
-  "lastUpdated": "2026-12-16T13:04:14.357Z",
+  "totalCharacters": 2370,
+  "lastUpdated": "2026-12-17T15:24:34.732Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -259,8 +259,8 @@
     {
       "name": "Hunter X Hunter",
       "anilistId": 136,
-      "totalQuotes": 41,
-      "totalCharacters": 18
+      "totalQuotes": 42,
+      "totalCharacters": 19
     },
     {
       "name": "Kannazuki no Miko",
@@ -4231,7 +4231,7 @@
     {
       "name": "Jujutsu Kaisen",
       "anilistId": 113415,
-      "totalQuotes": 10,
+      "totalQuotes": 11,
       "totalCharacters": 5
     },
     {
@@ -4255,8 +4255,8 @@
     {
       "name": "Tokyo Revengers",
       "anilistId": 120120,
-      "totalQuotes": 10,
-      "totalCharacters": 3
+      "totalQuotes": 11,
+      "totalCharacters": 4
     },
     {
       "name": "Subarashiki Kono Sekai",

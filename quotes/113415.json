@@ -1,9 +1,9 @@
 {
   "name": "Jujutsu Kaisen",
   "anilistId": 113415,
-  "totalQuotes": 10,
+  "totalQuotes": 11,
   "totalCharacters": 5,
-  "lastUpdated": "2026-12-16T13:03:38.666Z",
+  "lastUpdated": "2026-12-17T15:23:02.601Z",
   "quotes": [
     {
       "id": "quote_9214_1789907470512",
@@ -54,6 +54,11 @@
       "id": "quote_9397_1797426218666",
       "character": "Satoru Gojo",
       "quote": "I’ve always been a nice guy who cares for my students."
+    },
+    {
+      "id": "quote_9401_1797520982601",
+      "character": "Sukuna",
+      "quote": "If you want to switch, go ahead and switch."
     }
   ]
 }
