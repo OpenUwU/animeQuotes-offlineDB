@@ -1,9 +1,9 @@
 {
   "name": "Jujutsu Kaisen",
   "anilistId": 113415,
-  "totalQuotes": 11,
+  "totalQuotes": 12,
   "totalCharacters": 5,
-  "lastUpdated": "2026-12-17T15:23:02.601Z",
+  "lastUpdated": "2026-12-18T21:40:37.203Z",
   "quotes": [
     {
       "id": "quote_9214_1789907470512",
@@ -59,6 +59,11 @@
       "id": "quote_9401_1797520982601",
       "character": "Sukuna",
       "quote": "If you want to switch, go ahead and switch."
+    },
+    {
+      "id": "quote_9413_1797630037203",
+      "character": "Wasuke Itadori",
+      "quote": "Just help them, Just do it, That way when you die, you won’t die alone."
     }
   ]
 }
