@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9409,
+  "totalQuotes": 9411,
   "totalAnime": 737,
   "totalCharacters": 2373,
-  "lastUpdated": "2026-12-18T13:08:56.952Z",
+  "lastUpdated": "2026-12-18T14:39:18.351Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -49,7 +49,7 @@
     {
       "name": "ONE PIECE",
       "anilistId": 21,
-      "totalQuotes": 253,
+      "totalQuotes": 254,
       "totalCharacters": 48
     },
     {
@@ -4285,7 +4285,7 @@
     {
       "name": "Chainsaw Man",
       "anilistId": 127230,
-      "totalQuotes": 7,
+      "totalQuotes": 8,
       "totalCharacters": 5
     },
     {

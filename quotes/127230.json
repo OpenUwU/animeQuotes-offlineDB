@@ -1,9 +1,9 @@
 {
   "name": "Chainsaw Man",
   "anilistId": 127230,
-  "totalQuotes": 7,
+  "totalQuotes": 8,
   "totalCharacters": 5,
-  "lastUpdated": "2026-12-16T13:04:14.347Z",
+  "lastUpdated": "2026-12-18T14:09:10.379Z",
   "quotes": [
     {
       "id": "quote_9202_1789907347114",
@@ -39,6 +39,11 @@
       "id": "quote_9400_1797426254347",
       "character": "Kishibe",
       "quote": "Devils Fear [Hunters] With A Few Screws Loose."
+    },
+    {
+      "id": "quote_9410_1797602950379",
+      "character": "Makima",
+      "quote": "Truly Necessary Evils Are Always ... Controlled By The State."
     }
   ]
 }

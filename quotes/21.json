@@ -1,9 +1,9 @@
 {
   "name": "ONE PIECE",
   "anilistId": 21,
-  "totalQuotes": 253,
+  "totalQuotes": 254,
   "totalCharacters": 48,
-  "lastUpdated": "2026-12-18T12:08:45.240Z",
+  "lastUpdated": "2026-12-18T14:39:18.337Z",
   "quotes": [
     {
       "id": "quote_3083_1755663660339",
@@ -1269,6 +1269,11 @@
       "id": "quote_9407_1797595725240",
       "character": "Gol D. Roger",
       "quote": "Mywealthand treasures? If you want it, I’ll let you have it. Look for it, I left all of it at that place!"
+    },
+    {
+      "id": "quote_9411_1797604758337",
+      "character": "Basil Hawkins",
+      "quote": "Let me make two things clear; first of all, I hate to joke, furthermore the shadow of death looms over you on this day."
     }
   ]
 }
