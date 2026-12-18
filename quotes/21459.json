@@ -1,8 +1,8 @@
 {
   "name": "My Hero Academia",
   "anilistId": 21459,
-  "totalQuotes": 24,
-  "totalCharacters": 11,
+  "totalQuotes": 26,
+  "totalCharacters": 13,
   "quotes": [
     {
       "id": "quote_2143_1755682142142",
@@ -123,7 +123,17 @@
       "id": "quote_9405_1797587599172",
       "character": "Izuku Midoriya",
       "quote": "The deeper the darkness the more dazzling the light shines!"
+    },
+    {
+      "id": "quote_9408_1797599335316",
+      "character": "Shoto Todoroki",
+      "quote": "I’ll win with my mom’s power alone. I’ll never use your power in battle!"
+    },
+    {
+      "id": "quote_9409_1797599336917",
+      "character": "Shouta Aizawa",
+      "quote": "If you’re going to become a hero, you don’t have time for such leisurely events."
     }
   ],
-  "lastUpdated": "2026-12-18T09:53:19.172Z"
+  "lastUpdated": "2026-12-18T13:08:56.917Z"
 }

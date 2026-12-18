@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9407,
+  "totalQuotes": 9409,
   "totalAnime": 737,
-  "totalCharacters": 2371,
-  "lastUpdated": "2026-12-18T12:08:45.254Z",
+  "totalCharacters": 2373,
+  "lastUpdated": "2026-12-18T13:08:56.952Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -3895,8 +3895,8 @@
     {
       "name": "My Hero Academia",
       "anilistId": 21459,
-      "totalQuotes": 24,
-      "totalCharacters": 11
+      "totalQuotes": 26,
+      "totalCharacters": 13
     },
     {
       "name": "Tanaka-kun wa Itsumo Kedaruge",
