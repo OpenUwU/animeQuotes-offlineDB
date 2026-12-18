@@ -1,9 +1,9 @@
 {
   "name": "ONE PIECE",
   "anilistId": 21,
-  "totalQuotes": 251,
+  "totalQuotes": 252,
   "totalCharacters": 48,
-  "lastUpdated": "2026-12-16T13:04:03.417Z",
+  "lastUpdated": "2026-12-18T11:08:38.347Z",
   "quotes": [
     {
       "id": "quote_3083_1755663660339",
@@ -1259,6 +1259,11 @@
       "id": "quote_9399_1797426243417",
       "character": "Monkey D. Luffy",
       "quote": "Power isn’t determined by your size, but the size of your heart anddreams."
+    },
+    {
+      "id": "quote_9406_1797592118347",
+      "character": "Roronoa Zoro",
+      "quote": "Being strong isn’t just about having power or move, it about one’s spirit."
     }
   ]
 }
