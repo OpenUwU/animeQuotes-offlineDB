@@ -1,9 +1,9 @@
 {
   "name": "ONE PIECE",
   "anilistId": 21,
-  "totalQuotes": 252,
+  "totalQuotes": 253,
   "totalCharacters": 48,
-  "lastUpdated": "2026-12-18T11:08:38.347Z",
+  "lastUpdated": "2026-12-18T12:08:45.240Z",
   "quotes": [
     {
       "id": "quote_3083_1755663660339",
@@ -1264,6 +1264,11 @@
       "id": "quote_9406_1797592118347",
       "character": "Roronoa Zoro",
       "quote": "Being strong isn’t just about having power or move, it about one’s spirit."
+    },
+    {
+      "id": "quote_9407_1797595725240",
+      "character": "Gol D. Roger",
+      "quote": "Mywealthand treasures? If you want it, I’ll let you have it. Look for it, I left all of it at that place!"
     }
   ]
 }
