@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9411,
+  "totalQuotes": 9412,
   "totalAnime": 737,
-  "totalCharacters": 2373,
-  "lastUpdated": "2026-12-18T14:39:18.351Z",
+  "totalCharacters": 2374,
+  "lastUpdated": "2026-12-18T16:39:40.947Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -49,8 +49,8 @@
     {
       "name": "ONE PIECE",
       "anilistId": 21,
-      "totalQuotes": 254,
-      "totalCharacters": 48
+      "totalQuotes": 255,
+      "totalCharacters": 49
     },
     {
       "name": "School Rumble",

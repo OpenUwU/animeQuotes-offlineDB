@@ -1,9 +1,9 @@
 {
   "name": "ONE PIECE",
   "anilistId": 21,
-  "totalQuotes": 254,
-  "totalCharacters": 48,
-  "lastUpdated": "2026-12-18T14:39:18.337Z",
+  "totalQuotes": 255,
+  "totalCharacters": 49,
+  "lastUpdated": "2026-12-18T16:39:40.933Z",
   "quotes": [
     {
       "id": "quote_3083_1755663660339",
@@ -1274,6 +1274,11 @@
       "id": "quote_9411_1797604758337",
       "character": "Basil Hawkins",
       "quote": "Let me make two things clear; first of all, I hate to joke, furthermore the shadow of death looms over you on this day."
+    },
+    {
+      "id": "quote_9412_1797611980933",
+      "character": "Edward Newgate",
+      "quote": "It doesn’t matter who your parents were. Everyone is a child of the sea."
     }
   ]
 }
