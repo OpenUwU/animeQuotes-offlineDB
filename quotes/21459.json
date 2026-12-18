@@ -1,7 +1,7 @@
 {
   "name": "My Hero Academia",
   "anilistId": 21459,
-  "totalQuotes": 23,
+  "totalQuotes": 24,
   "totalCharacters": 11,
   "quotes": [
     {
@@ -118,7 +118,12 @@
       "id": "quote_9398_1797426238595",
       "character": "Tamaki Amajiki",
       "quote": "Not following through to the end can be fatal."
+    },
+    {
+      "id": "quote_9405_1797587599172",
+      "character": "Izuku Midoriya",
+      "quote": "The deeper the darkness the more dazzling the light shines!"
     }
   ],
-  "lastUpdated": "2026-12-16T13:03:58.595Z"
+  "lastUpdated": "2026-12-18T09:53:19.172Z"
 }

@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9404,
+  "totalQuotes": 9405,
   "totalAnime": 737,
   "totalCharacters": 2371,
-  "lastUpdated": "2026-12-17T20:09:53.541Z",
+  "lastUpdated": "2026-12-18T09:53:19.185Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -3895,7 +3895,7 @@
     {
       "name": "My Hero Academia",
       "anilistId": 21459,
-      "totalQuotes": 23,
+      "totalQuotes": 24,
       "totalCharacters": 11
     },
     {
