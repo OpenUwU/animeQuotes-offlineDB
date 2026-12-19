@@ -1,9 +1,9 @@
 {
   "name": "Kaijuu 8-gou",
   "anilistId": 153288,
-  "totalQuotes": 8,
+  "totalQuotes": 9,
   "totalCharacters": 3,
-  "lastUpdated": "2026-12-14T08:31:28.542Z",
+  "lastUpdated": "2026-12-19T16:54:20.544Z",
   "quotes": [
     {
       "id": "quote_9307_1796927442673",
@@ -44,6 +44,11 @@
       "id": "quote_9367_1797237088542",
       "character": "Kafka Hibino",
       "quote": "I’ll do everything I can, no matter what it is, until I reach Mina’s side."
+    },
+    {
+      "id": "quote_9416_1797699260544",
+      "character": "Kafka Hibino",
+      "quote": "Let’s see who can be a cooler Defense Force officer!"
     }
   ]
 }
