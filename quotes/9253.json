@@ -1,9 +1,9 @@
 {
   "name": "Steins;Gate",
   "anilistId": 9253,
-  "totalQuotes": 43,
+  "totalQuotes": 44,
   "totalCharacters": 8,
-  "lastUpdated": "2026-12-15T11:58:44.885Z",
+  "lastUpdated": "2026-12-19T02:41:26.245Z",
   "quotes": [
     {
       "id": "quote_1615_1755682004332",
@@ -219,6 +219,11 @@
       "id": "quote_9386_1797335924885",
       "character": "Rintaro Okabe",
       "quote": "You must not change the past, once it’s been established."
+    },
+    {
+      "id": "quote_9414_1797648086245",
+      "character": "Kurisu Makise",
+      "quote": "You can run away, but that’ll just make it worse!"
     }
   ]
 }

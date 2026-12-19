@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9413,
+  "totalQuotes": 9414,
   "totalAnime": 737,
   "totalCharacters": 2374,
-  "lastUpdated": "2026-12-18T21:40:37.215Z",
+  "lastUpdated": "2026-12-19T02:41:26.255Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -2089,7 +2089,7 @@
     {
       "name": "Steins;Gate",
       "anilistId": 9253,
-      "totalQuotes": 43,
+      "totalQuotes": 44,
       "totalCharacters": 8
     },
     {
