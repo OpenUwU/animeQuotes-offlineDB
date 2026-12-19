@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9417,
+  "totalQuotes": 9418,
   "totalAnime": 737,
-  "totalCharacters": 2374,
-  "lastUpdated": "2026-12-19T16:54:25.206Z",
+  "totalCharacters": 2375,
+  "lastUpdated": "2026-12-19T17:54:34.739Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -4195,8 +4195,8 @@
     {
       "name": "Enen no Shouboutai",
       "anilistId": 105310,
-      "totalQuotes": 6,
-      "totalCharacters": 5
+      "totalQuotes": 7,
+      "totalCharacters": 6
     },
     {
       "name": "Dr. STONE",

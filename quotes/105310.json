@@ -1,9 +1,9 @@
 {
   "name": "Enen no Shouboutai",
   "anilistId": 105310,
-  "totalQuotes": 6,
-  "totalCharacters": 5,
-  "lastUpdated": "2026-12-14T18:30:02.501Z",
+  "totalQuotes": 7,
+  "totalCharacters": 6,
+  "lastUpdated": "2026-12-19T17:54:34.728Z",
   "quotes": [
     {
       "id": "quote_9229_1789909670320",
@@ -34,6 +34,11 @@
       "id": "quote_9380_1797273002500",
       "character": "Hibana",
       "quote": "How can you call yourself a hero like this? Let me open your eyes and show you how pathetic you are."
+    },
+    {
+      "id": "quote_9418_1797702874728",
+      "character": "Iris",
+      "quote": "If you pray with all your heart, you can find comfort, and people have been saved by it."
     }
   ]
 }
