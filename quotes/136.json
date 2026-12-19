@@ -1,9 +1,9 @@
 {
   "name": "Hunter X Hunter",
   "anilistId": 136,
-  "totalQuotes": 43,
-  "totalCharacters": 19,
-  "lastUpdated": "2026-12-19T16:54:25.177Z",
+  "totalQuotes": 44,
+  "totalCharacters": 20,
+  "lastUpdated": "2026-12-19T19:55:03.878Z",
   "quotes": [
     {
       "id": "quote_887_1755663472986",
@@ -219,6 +219,11 @@
       "id": "quote_9417_1797699265177",
       "character": "Killua Zoldyck",
       "quote": "We didn’t do anything, our enemies did."
+    },
+    {
+      "id": "quote_9419_1797710103878",
+      "character": "Hisoka Morow",
+      "quote": "I’ll wait. And when the fruit is ripe, I’ll pluck it."
     }
   ]
 }

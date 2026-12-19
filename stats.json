@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9418,
+  "totalQuotes": 9419,
   "totalAnime": 737,
-  "totalCharacters": 2375,
-  "lastUpdated": "2026-12-19T17:54:34.739Z",
+  "totalCharacters": 2376,
+  "lastUpdated": "2026-12-19T19:55:03.890Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -259,8 +259,8 @@
     {
       "name": "Hunter X Hunter",
       "anilistId": 136,
-      "totalQuotes": 43,
-      "totalCharacters": 19
+      "totalQuotes": 44,
+      "totalCharacters": 20
     },
     {
       "name": "Kannazuki no Miko",
