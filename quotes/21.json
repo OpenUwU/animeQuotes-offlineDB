@@ -1,9 +1,9 @@
 {
   "name": "ONE PIECE",
   "anilistId": 21,
-  "totalQuotes": 255,
+  "totalQuotes": 256,
   "totalCharacters": 49,
-  "lastUpdated": "2026-12-18T16:39:40.933Z",
+  "lastUpdated": "2026-12-19T11:56:37.861Z",
   "quotes": [
     {
       "id": "quote_3083_1755663660339",
@@ -1279,6 +1279,11 @@
       "id": "quote_9412_1797611980933",
       "character": "Edward Newgate",
       "quote": "It doesn’t matter who your parents were. Everyone is a child of the sea."
+    },
+    {
+      "id": "quote_9415_1797681397861",
+      "character": "Brook",
+      "quote": "What do you know of death?!! Have you ever died?!! You think death will preserve your cause forever?!! Ridiculous!! Death leaves nothing behind!!"
     }
   ]
 }
