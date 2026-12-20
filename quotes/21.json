@@ -1,9 +1,9 @@
 {
   "name": "ONE PIECE",
   "anilistId": 21,
-  "totalQuotes": 256,
+  "totalQuotes": 257,
   "totalCharacters": 49,
-  "lastUpdated": "2026-12-19T11:56:37.861Z",
+  "lastUpdated": "2026-12-20T11:12:25.720Z",
   "quotes": [
     {
       "id": "quote_3083_1755663660339",
@@ -1284,6 +1284,11 @@
       "id": "quote_9415_1797681397861",
       "character": "Brook",
       "quote": "What do you know of death?!! Have you ever died?!! You think death will preserve your cause forever?!! Ridiculous!! Death leaves nothing behind!!"
+    },
+    {
+      "id": "quote_9420_1797765145720",
+      "character": "Donquixote Doflamingo",
+      "quote": "Pirates are evil? The Marines are righteous?… Justice will prevail, you say? But of course, it will! Whoever wins this war becomes justice!"
     }
   ]
 }
