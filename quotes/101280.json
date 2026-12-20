@@ -1,9 +1,9 @@
 {
   "name": "Tensei Shitara Slime Datta Ken",
   "anilistId": 101280,
-  "totalQuotes": 10,
-  "totalCharacters": 6,
-  "lastUpdated": "2026-12-17T20:09:53.519Z",
+  "totalQuotes": 11,
+  "totalCharacters": 7,
+  "lastUpdated": "2026-12-20T15:46:19.808Z",
   "quotes": [
     {
       "id": "quote_9208_1789907395940",
@@ -54,6 +54,11 @@
       "id": "quote_9404_1797538193519",
       "character": "Hakuro",
       "quote": "To live is to struggle. To struggle is to grow. And to grow is to become something more than you were yesterday."
+    },
+    {
+      "id": "quote_9422_1797781579808",
+      "character": "Veldora Tempest",
+      "quote": "What?! A mere slime proposes friendship with me, the feared Storm Dragon?!"
     }
   ]
 }
