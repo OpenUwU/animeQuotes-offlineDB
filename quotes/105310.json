@@ -1,9 +1,9 @@
 {
   "name": "Enen no Shouboutai",
   "anilistId": 105310,
-  "totalQuotes": 7,
+  "totalQuotes": 8,
   "totalCharacters": 6,
-  "lastUpdated": "2026-12-19T17:54:34.728Z",
+  "lastUpdated": "2026-12-20T13:00:54.349Z",
   "quotes": [
     {
       "id": "quote_9229_1789909670320",
@@ -39,6 +39,11 @@
       "id": "quote_9418_1797702874728",
       "character": "Iris",
       "quote": "If you pray with all your heart, you can find comfort, and people have been saved by it."
+    },
+    {
+      "id": "quote_9421_1797771654349",
+      "character": "Shinra Kusakabe",
+      "quote": "I will get back up as often as it takes, and each time, I won't be beaten."
     }
   ]
 }
