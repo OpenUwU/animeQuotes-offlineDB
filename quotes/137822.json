@@ -1,9 +1,9 @@
 {
   "name": "Blue Lock",
   "anilistId": 137822,
-  "totalQuotes": 7,
+  "totalQuotes": 8,
   "totalCharacters": 2,
-  "lastUpdated": "2026-12-13T12:44:28.953Z",
+  "lastUpdated": "2026-12-21T12:18:00.405Z",
   "quotes": [
     {
       "id": "quote_9297_1796825170135",
@@ -39,6 +39,11 @@
       "id": "quote_9363_1797165868953",
       "character": "Rin Itoshi",
       "quote": "Losing in soccer means losing your reason to exist."
+    },
+    {
+      "id": "quote_9425_1797855480405",
+      "character": "Yoichi Isagi",
+      "quote": "I will lead Japan to win the U-20 World Cup!"
     }
   ]
 }

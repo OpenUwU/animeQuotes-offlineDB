@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9424,
+  "totalQuotes": 9425,
   "totalAnime": 737,
   "totalCharacters": 2378,
-  "lastUpdated": "2026-12-21T00:18:12.355Z",
+  "lastUpdated": "2026-12-21T12:18:00.416Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -4297,7 +4297,7 @@
     {
       "name": "Blue Lock",
       "anilistId": 137822,
-      "totalQuotes": 7,
+      "totalQuotes": 8,
       "totalCharacters": 2
     },
     {
