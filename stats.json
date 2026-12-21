@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9427,
+  "totalQuotes": 9430,
   "totalAnime": 737,
-  "totalCharacters": 2380,
-  "lastUpdated": "2026-12-21T14:18:17.947Z",
+  "totalCharacters": 2382,
+  "lastUpdated": "2026-12-21T15:48:37.364Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -2815,8 +2815,8 @@
     {
       "name": "Attack on Titan",
       "anilistId": 16498,
-      "totalQuotes": 84,
-      "totalCharacters": 21
+      "totalQuotes": 85,
+      "totalCharacters": 22
     },
     {
       "name": "Devil Survivor 2",
@@ -4153,7 +4153,7 @@
     {
       "name": "Kimetsu no Yaiba",
       "anilistId": 101922,
-      "totalQuotes": 13,
+      "totalQuotes": 14,
       "totalCharacters": 7
     },
     {
@@ -4297,8 +4297,8 @@
     {
       "name": "Blue Lock",
       "anilistId": 137822,
-      "totalQuotes": 8,
-      "totalCharacters": 2
+      "totalQuotes": 9,
+      "totalCharacters": 3
     },
     {
       "name": "SPY×FAMILY",

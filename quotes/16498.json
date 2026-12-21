@@ -1,9 +1,9 @@
 {
   "name": "Attack on Titan",
   "anilistId": 16498,
-  "totalQuotes": 84,
-  "totalCharacters": 21,
-  "lastUpdated": "2026-12-14T18:29:57.903Z",
+  "totalQuotes": 85,
+  "totalCharacters": 22,
+  "lastUpdated": "2026-12-21T15:48:37.348Z",
   "quotes": [
     {
       "id": "quote_819_1755681815147",
@@ -424,6 +424,11 @@
       "id": "quote_9379_1797272997903",
       "character": "Armin Arlert",
       "quote": "Everyone can make a choice after they have learned what it will result in. It is so easy to say we should have done it this way afterwards. But you can’t know what your choice will result in before actually choosing."
+    },
+    {
+      "id": "quote_9430_1797868117348",
+      "character": "Annie Leonhart",
+      "quote": "Going against the flow… takes a lot of courage. I respect that. Maybe people who can do it are just stupid, but… Well… What I’m sure of is that people like that are rare."
     }
   ]
 }

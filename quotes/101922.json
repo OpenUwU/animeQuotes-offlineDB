@@ -1,9 +1,9 @@
 {
   "name": "Kimetsu no Yaiba",
   "anilistId": 101922,
-  "totalQuotes": 13,
+  "totalQuotes": 14,
   "totalCharacters": 7,
-  "lastUpdated": "2026-12-20T17:46:54.971Z",
+  "lastUpdated": "2026-12-21T15:18:24.449Z",
   "quotes": [
     {
       "id": "quote_9224_1789909370536",
@@ -69,6 +69,11 @@
       "id": "quote_9423_1797788814971",
       "character": "Zenitsu Agatsuma",
       "quote": "I’ve… been protecting it… because you… said that… this thing is more important to you… than your own life."
+    },
+    {
+      "id": "quote_9428_1797866304449",
+      "character": "Muzan Kibutsuji",
+      "quote": "Does my complexion look terrible to you? Does my face look pale to you? Do I look weak to you? Does it look like I haven’t got long to live? Does it look like I’m close to death?"
     }
   ]
 }
