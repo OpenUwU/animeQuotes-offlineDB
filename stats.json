@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9430,
+  "totalQuotes": 9431,
   "totalAnime": 737,
-  "totalCharacters": 2382,
-  "lastUpdated": "2026-12-21T15:48:37.364Z",
+  "totalCharacters": 2383,
+  "lastUpdated": "2026-12-21T17:48:55.766Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -4267,8 +4267,8 @@
     {
       "name": "Horimiya",
       "anilistId": 124080,
-      "totalQuotes": 8,
-      "totalCharacters": 4
+      "totalQuotes": 9,
+      "totalCharacters": 5
     },
     {
       "name": "Monster",
