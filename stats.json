@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9425,
+  "totalQuotes": 9427,
   "totalAnime": 737,
-  "totalCharacters": 2378,
-  "lastUpdated": "2026-12-21T12:18:00.416Z",
+  "totalCharacters": 2380,
+  "lastUpdated": "2026-12-21T14:18:17.947Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -3895,8 +3895,8 @@
     {
       "name": "My Hero Academia",
       "anilistId": 21459,
-      "totalQuotes": 26,
-      "totalCharacters": 13
+      "totalQuotes": 27,
+      "totalCharacters": 14
     },
     {
       "name": "Tanaka-kun wa Itsumo Kedaruge",
@@ -4123,8 +4123,8 @@
     {
       "name": "Tensei Shitara Slime Datta Ken",
       "anilistId": 101280,
-      "totalQuotes": 11,
-      "totalCharacters": 7
+      "totalQuotes": 12,
+      "totalCharacters": 8
     },
     {
       "name": "Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai",

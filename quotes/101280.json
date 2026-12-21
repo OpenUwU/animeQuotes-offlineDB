@@ -1,9 +1,9 @@
 {
   "name": "Tensei Shitara Slime Datta Ken",
   "anilistId": 101280,
-  "totalQuotes": 11,
-  "totalCharacters": 7,
-  "lastUpdated": "2026-12-20T15:46:19.808Z",
+  "totalQuotes": 12,
+  "totalCharacters": 8,
+  "lastUpdated": "2026-12-21T14:18:17.936Z",
   "quotes": [
     {
       "id": "quote_9208_1789907395940",
@@ -59,6 +59,11 @@
       "id": "quote_9422_1797781579808",
       "character": "Veldora Tempest",
       "quote": "What?! A mere slime proposes friendship with me, the feared Storm Dragon?!"
+    },
+    {
+      "id": "quote_9427_1797862697936",
+      "character": "Guy Crimson",
+      "quote": "I am the one who rules over all demons. To me, you are nothing more than a speck of dust."
     }
   ]
 }
