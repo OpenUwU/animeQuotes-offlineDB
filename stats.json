@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9423,
+  "totalQuotes": 9424,
   "totalAnime": 737,
-  "totalCharacters": 2377,
-  "lastUpdated": "2026-12-20T17:46:54.986Z",
+  "totalCharacters": 2378,
+  "lastUpdated": "2026-12-21T00:18:12.355Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -4231,8 +4231,8 @@
     {
       "name": "Jujutsu Kaisen",
       "anilistId": 113415,
-      "totalQuotes": 12,
-      "totalCharacters": 5
+      "totalQuotes": 13,
+      "totalCharacters": 6
     },
     {
       "name": "Yaojing Zhongzhi Shouce",

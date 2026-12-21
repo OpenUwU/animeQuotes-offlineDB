@@ -1,9 +1,9 @@
 {
   "name": "Jujutsu Kaisen",
   "anilistId": 113415,
-  "totalQuotes": 12,
-  "totalCharacters": 5,
-  "lastUpdated": "2026-12-18T21:40:37.203Z",
+  "totalQuotes": 13,
+  "totalCharacters": 6,
+  "lastUpdated": "2026-12-21T00:18:12.342Z",
   "quotes": [
     {
       "id": "quote_9214_1789907470512",
@@ -64,6 +64,11 @@
       "id": "quote_9413_1797630037203",
       "character": "Wasuke Itadori",
       "quote": "Just help them, Just do it, That way when you die, you won’t die alone."
+    },
+    {
+      "id": "quote_9424_1797812292342",
+      "character": "Megumi Fushiguro",
+      "quote": "Our positions are reversed now."
     }
   ]
 }
