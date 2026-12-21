@@ -1,9 +1,9 @@
 {
   "name": "Steins;Gate",
   "anilistId": 9253,
-  "totalQuotes": 44,
+  "totalQuotes": 45,
   "totalCharacters": 8,
-  "lastUpdated": "2026-12-19T02:41:26.245Z",
+  "lastUpdated": "2026-12-21T22:35:26.413Z",
   "quotes": [
     {
       "id": "quote_1615_1755682004332",
@@ -224,6 +224,11 @@
       "id": "quote_9414_1797648086245",
       "character": "Kurisu Makise",
       "quote": "You can run away, but that’ll just make it worse!"
+    },
+    {
+      "id": "quote_9433_1797892526413",
+      "character": "Rintaro Okabe",
+      "quote": "The‘present is a leaf floating on top of the river. It moves along with the flow from past to future."
     }
   ]
 }

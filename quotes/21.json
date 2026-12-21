@@ -1,9 +1,9 @@
 {
   "name": "ONE PIECE",
   "anilistId": 21,
-  "totalQuotes": 257,
+  "totalQuotes": 258,
   "totalCharacters": 49,
-  "lastUpdated": "2026-12-20T11:12:25.720Z",
+  "lastUpdated": "2026-12-21T22:35:21.967Z",
   "quotes": [
     {
       "id": "quote_3083_1755663660339",
@@ -1289,6 +1289,11 @@
       "id": "quote_9420_1797765145720",
       "character": "Donquixote Doflamingo",
       "quote": "Pirates are evil? The Marines are righteous?… Justice will prevail, you say? But of course, it will! Whoever wins this war becomes justice!"
+    },
+    {
+      "id": "quote_9432_1797892521967",
+      "character": "Roronoa Zoro",
+      "quote": "Ha, you want to kill me? You couldn’t even kill my boredom…"
     }
   ]
 }
