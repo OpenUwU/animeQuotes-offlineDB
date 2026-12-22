@@ -1,9 +1,9 @@
 {
   "name": "SPY×FAMILY",
   "anilistId": 140960,
-  "totalQuotes": 7,
-  "totalCharacters": 4,
-  "lastUpdated": "2026-12-15T11:58:04.278Z",
+  "totalQuotes": 8,
+  "totalCharacters": 5,
+  "lastUpdated": "2026-12-22T00:35:42.223Z",
   "quotes": [
     {
       "id": "quote_9249_1790355726059",
@@ -39,6 +39,11 @@
       "id": "quote_9385_1797335884277",
       "character": "Anya Forger",
       "quote": "Papa is the world's biggest liar. But… he's a cool liar."
+    },
+    {
+      "id": "quote_9435_1797899742223",
+      "character": "Franky Franklin",
+      "quote": "I already told you once—you gotta keep your emotions out of this. If you value your life, never trust anyone."
     }
   ]
 }

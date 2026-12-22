@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9434,
+  "totalQuotes": 9435,
   "totalAnime": 737,
-  "totalCharacters": 2383,
-  "lastUpdated": "2026-12-21T23:35:35.930Z",
+  "totalCharacters": 2384,
+  "lastUpdated": "2026-12-22T00:35:42.239Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -4303,8 +4303,8 @@
     {
       "name": "SPY×FAMILY",
       "anilistId": 140960,
-      "totalQuotes": 7,
-      "totalCharacters": 4
+      "totalQuotes": 8,
+      "totalCharacters": 5
     },
     {
       "name": "Shiki",
