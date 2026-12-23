@@ -1,9 +1,9 @@
 {
   "name": "Jujutsu Kaisen",
   "anilistId": 113415,
-  "totalQuotes": 13,
+  "totalQuotes": 14,
   "totalCharacters": 6,
-  "lastUpdated": "2026-12-21T00:18:12.342Z",
+  "lastUpdated": "2026-12-23T02:39:15.959Z",
   "quotes": [
     {
       "id": "quote_9214_1789907470512",
@@ -69,6 +69,11 @@
       "id": "quote_9424_1797812292342",
       "character": "Megumi Fushiguro",
       "quote": "Our positions are reversed now."
+    },
+    {
+      "id": "quote_9437_1797993555959",
+      "character": "Yuji Itadori",
+      "quote": "I’m into girls like Jennifer Lawrence. Nice to meet you!"
     }
   ]
 }
