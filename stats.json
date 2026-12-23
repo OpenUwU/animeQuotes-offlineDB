@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9441,
+  "totalQuotes": 9442,
   "totalAnime": 737,
-  "totalCharacters": 2385,
-  "lastUpdated": "2026-12-23T15:22:32.747Z",
+  "totalCharacters": 2386,
+  "lastUpdated": "2026-12-23T16:39:27.708Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -4087,8 +4087,8 @@
     {
       "name": "Tate no Yuusha no Nariagari",
       "anilistId": 99263,
-      "totalQuotes": 10,
-      "totalCharacters": 5
+      "totalQuotes": 11,
+      "totalCharacters": 6
     },
     {
       "name": "Takane to Hana",
