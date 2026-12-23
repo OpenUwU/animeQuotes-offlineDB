@@ -1,9 +1,9 @@
 {
   "name": "Kusuriya no Hitorigoto",
   "anilistId": 161645,
-  "totalQuotes": 11,
+  "totalQuotes": 12,
   "totalCharacters": 4,
-  "lastUpdated": "2026-12-21T23:35:35.916Z",
+  "lastUpdated": "2026-12-23T18:39:45.372Z",
   "quotes": [
     {
       "id": "quote_9319_1796929354025",
@@ -59,6 +59,11 @@
       "id": "quote_9434_1797896135916",
       "character": "Lakan",
       "quote": "How can I deny such a request, especially from my lovely daughter?"
+    },
+    {
+      "id": "quote_9443_1798051185372",
+      "character": "Jinshi",
+      "quote": "I see. If you notice anything, report to me."
     }
   ]
 }

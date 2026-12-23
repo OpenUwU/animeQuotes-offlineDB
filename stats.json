@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9442,
+  "totalQuotes": 9443,
   "totalAnime": 737,
   "totalCharacters": 2386,
-  "lastUpdated": "2026-12-23T16:39:27.708Z",
+  "lastUpdated": "2026-12-23T18:39:45.384Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -4363,7 +4363,7 @@
     {
       "name": "Kusuriya no Hitorigoto",
       "anilistId": 161645,
-      "totalQuotes": 11,
+      "totalQuotes": 12,
       "totalCharacters": 4
     },
     {
