@@ -1,9 +1,9 @@
 {
   "name": "Jujutsu Kaisen",
   "anilistId": 113415,
-  "totalQuotes": 14,
+  "totalQuotes": 15,
   "totalCharacters": 6,
-  "lastUpdated": "2026-12-23T02:39:15.959Z",
+  "lastUpdated": "2026-12-23T12:21:55.506Z",
   "quotes": [
     {
       "id": "quote_9214_1789907470512",
@@ -74,6 +74,11 @@
       "id": "quote_9437_1797993555959",
       "character": "Yuji Itadori",
       "quote": "I’m into girls like Jennifer Lawrence. Nice to meet you!"
+    },
+    {
+      "id": "quote_9439_1798028515506",
+      "character": "Sukuna",
+      "quote": "Even if the parts of me inside you die, there are eighteen other fragments of my soul."
     }
   ]
 }
