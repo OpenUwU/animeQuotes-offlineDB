@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9437,
+  "totalQuotes": 9438,
   "totalAnime": 737,
-  "totalCharacters": 2384,
-  "lastUpdated": "2026-12-23T02:39:15.998Z",
+  "totalCharacters": 2385,
+  "lastUpdated": "2026-12-23T11:21:46.364Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -2089,8 +2089,8 @@
     {
       "name": "Steins;Gate",
       "anilistId": 9253,
-      "totalQuotes": 45,
-      "totalCharacters": 8
+      "totalQuotes": 46,
+      "totalCharacters": 9
     },
     {
       "name": "Hanasaku Iroha",

@@ -1,9 +1,9 @@
 {
   "name": "Steins;Gate",
   "anilistId": 9253,
-  "totalQuotes": 45,
-  "totalCharacters": 8,
-  "lastUpdated": "2026-12-21T22:35:26.413Z",
+  "totalQuotes": 46,
+  "totalCharacters": 9,
+  "lastUpdated": "2026-12-23T11:21:46.351Z",
   "quotes": [
     {
       "id": "quote_1615_1755682004332",
@@ -229,6 +229,11 @@
       "id": "quote_9433_1797892526413",
       "character": "Rintaro Okabe",
       "quote": "The‘present is a leaf floating on top of the river. It moves along with the flow from past to future."
+    },
+    {
+      "id": "quote_9438_1798024906351",
+      "character": "Moeka Kiryuu",
+      "quote": "Look, even if we were enemies in the world you were before, right now I’m your only ally. Even if the whole world turned against you, I would continue to be your only ally."
     }
   ]
 }
