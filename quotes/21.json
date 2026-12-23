@@ -1,9 +1,9 @@
 {
   "name": "ONE PIECE",
   "anilistId": 21,
-  "totalQuotes": 258,
+  "totalQuotes": 259,
   "totalCharacters": 49,
-  "lastUpdated": "2026-12-21T22:35:21.967Z",
+  "lastUpdated": "2026-12-23T13:52:13.931Z",
   "quotes": [
     {
       "id": "quote_3083_1755663660339",
@@ -1294,6 +1294,11 @@
       "id": "quote_9432_1797892521967",
       "character": "Roronoa Zoro",
       "quote": "Ha, you want to kill me? You couldn’t even kill my boredom…"
+    },
+    {
+      "id": "quote_9440_1798033933931",
+      "character": "Donquixote Doflamingo",
+      "quote": "The time is almost here. Go and lay the groundwork. A world where only true pirates can survive will soon be upon us. Those without power, flee while you can."
     }
   ]
 }
