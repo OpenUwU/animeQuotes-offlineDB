@@ -1,9 +1,9 @@
 {
   "name": "Enen no Shouboutai",
   "anilistId": 105310,
-  "totalQuotes": 8,
+  "totalQuotes": 9,
   "totalCharacters": 6,
-  "lastUpdated": "2026-12-20T13:00:54.349Z",
+  "lastUpdated": "2026-12-23T15:22:32.731Z",
   "quotes": [
     {
       "id": "quote_9229_1789909670320",
@@ -44,6 +44,11 @@
       "id": "quote_9421_1797771654349",
       "character": "Shinra Kusakabe",
       "quote": "I will get back up as often as it takes, and each time, I won't be beaten."
+    },
+    {
+      "id": "quote_9441_1798039352731",
+      "character": "Arthur Boyle",
+      "quote": "Sometimes you see things, by closing your eyes."
     }
   ]
 }

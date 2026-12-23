@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9440,
+  "totalQuotes": 9441,
   "totalAnime": 737,
   "totalCharacters": 2385,
-  "lastUpdated": "2026-12-23T13:52:13.949Z",
+  "lastUpdated": "2026-12-23T15:22:32.747Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -4195,7 +4195,7 @@
     {
       "name": "Enen no Shouboutai",
       "anilistId": 105310,
-      "totalQuotes": 8,
+      "totalQuotes": 9,
       "totalCharacters": 6
     },
     {
