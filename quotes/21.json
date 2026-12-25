@@ -1,9 +1,9 @@
 {
   "name": "ONE PIECE",
   "anilistId": 21,
-  "totalQuotes": 259,
+  "totalQuotes": 261,
   "totalCharacters": 49,
-  "lastUpdated": "2026-12-23T13:52:13.931Z",
+  "lastUpdated": "2026-12-25T22:04:15.915Z",
   "quotes": [
     {
       "id": "quote_3083_1755663660339",
@@ -1299,6 +1299,16 @@
       "id": "quote_9440_1798033933931",
       "character": "Donquixote Doflamingo",
       "quote": "The time is almost here. Go and lay the groundwork. A world where only true pirates can survive will soon be upon us. Those without power, flee while you can."
+    },
+    {
+      "id": "quote_9448_1798220906590",
+      "character": "Fujitora",
+      "quote": "If you lose credibility by just admitting fault, then you didn’t have any in the first place."
+    },
+    {
+      "id": "quote_9449_1798236255915",
+      "character": "Roronoa Zoro",
+      "quote": "It’s true that there are some things that I’d rather not cut… But let me ask you… Have you ever met a beast… That you were sure would never bite?"
     }
   ]
 }

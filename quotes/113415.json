@@ -1,9 +1,9 @@
 {
   "name": "Jujutsu Kaisen",
   "anilistId": 113415,
-  "totalQuotes": 15,
+  "totalQuotes": 16,
   "totalCharacters": 6,
-  "lastUpdated": "2026-12-23T12:21:55.506Z",
+  "lastUpdated": "2026-12-23T20:25:08.444Z",
   "quotes": [
     {
       "id": "quote_9214_1789907470512",
@@ -79,6 +79,11 @@
       "id": "quote_9439_1798028515506",
       "character": "Sukuna",
       "quote": "Even if the parts of me inside you die, there are eighteen other fragments of my soul."
+    },
+    {
+      "id": "quote_9444_1798057508444",
+      "character": "Wasuke Itadori",
+      "quote": "It doesn’t have to be everyone, just help the people around you, as much as you can. Wasuke Itadori"
     }
   ]
 }

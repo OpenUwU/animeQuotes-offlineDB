@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9441,
+  "totalQuotes": 9449,
   "totalAnime": 737,
-  "totalCharacters": 2385,
-  "lastUpdated": "2026-12-23T15:22:32.747Z",
+  "totalCharacters": 2388,
+  "lastUpdated": "2026-12-25T22:04:15.928Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -49,7 +49,7 @@
     {
       "name": "ONE PIECE",
       "anilistId": 21,
-      "totalQuotes": 259,
+      "totalQuotes": 261,
       "totalCharacters": 49
     },
     {
@@ -4087,8 +4087,8 @@
     {
       "name": "Tate no Yuusha no Nariagari",
       "anilistId": 99263,
-      "totalQuotes": 10,
-      "totalCharacters": 5
+      "totalQuotes": 11,
+      "totalCharacters": 6
     },
     {
       "name": "Takane to Hana",
@@ -4123,8 +4123,8 @@
     {
       "name": "Tensei Shitara Slime Datta Ken",
       "anilistId": 101280,
-      "totalQuotes": 12,
-      "totalCharacters": 8
+      "totalQuotes": 13,
+      "totalCharacters": 9
     },
     {
       "name": "Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai",
@@ -4231,7 +4231,7 @@
     {
       "name": "Jujutsu Kaisen",
       "anilistId": 113415,
-      "totalQuotes": 15,
+      "totalQuotes": 16,
       "totalCharacters": 6
     },
     {
@@ -4297,7 +4297,7 @@
     {
       "name": "Blue Lock",
       "anilistId": 137822,
-      "totalQuotes": 9,
+      "totalQuotes": 10,
       "totalCharacters": 3
     },
     {
@@ -4363,7 +4363,7 @@
     {
       "name": "Kusuriya no Hitorigoto",
       "anilistId": 161645,
-      "totalQuotes": 11,
+      "totalQuotes": 12,
       "totalCharacters": 4
     },
     {
@@ -4405,8 +4405,8 @@
     {
       "name": "Oni no Hanayome",
       "anilistId": 194219,
-      "totalQuotes": 6,
-      "totalCharacters": 3
+      "totalQuotes": 7,
+      "totalCharacters": 4
     },
     {
       "name": "LIAR GAME",
