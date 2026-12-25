@@ -1,9 +1,9 @@
 {
   "name": "Blue Lock",
   "anilistId": 137822,
-  "totalQuotes": 9,
+  "totalQuotes": 10,
   "totalCharacters": 3,
-  "lastUpdated": "2026-12-21T15:18:27.403Z",
+  "lastUpdated": "2026-12-25T14:32:21.025Z",
   "quotes": [
     {
       "id": "quote_9297_1796825170135",
@@ -49,6 +49,11 @@
       "id": "quote_9429_1797866307403",
       "character": "Meguru Bachira",
       "quote": "I've learned that the only one who can save me is me."
+    },
+    {
+      "id": "quote_9447_1798209141025",
+      "character": "Rin Itoshi",
+      "quote": "The only one who decides my worth is me."
     }
   ]
 }
