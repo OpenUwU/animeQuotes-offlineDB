@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9447,
+  "totalQuotes": 9448,
   "totalAnime": 737,
   "totalCharacters": 2388,
-  "lastUpdated": "2026-12-25T14:32:21.039Z",
+  "lastUpdated": "2026-12-25T17:48:26.608Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -49,7 +49,7 @@
     {
       "name": "ONE PIECE",
       "anilistId": 21,
-      "totalQuotes": 259,
+      "totalQuotes": 260,
       "totalCharacters": 49
     },
     {
