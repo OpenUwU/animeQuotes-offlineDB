@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9445,
+  "totalQuotes": 9446,
   "totalAnime": 737,
-  "totalCharacters": 2387,
-  "lastUpdated": "2026-12-24T23:38:03.007Z",
+  "totalCharacters": 2388,
+  "lastUpdated": "2026-12-25T10:31:48.405Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -4405,8 +4405,8 @@
     {
       "name": "Oni no Hanayome",
       "anilistId": 194219,
-      "totalQuotes": 6,
-      "totalCharacters": 3
+      "totalQuotes": 7,
+      "totalCharacters": 4
     },
     {
       "name": "LIAR GAME",
