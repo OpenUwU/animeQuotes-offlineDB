@@ -1,9 +1,9 @@
 {
   "name": "Tensei Shitara Slime Datta Ken",
   "anilistId": 101280,
-  "totalQuotes": 12,
-  "totalCharacters": 8,
-  "lastUpdated": "2026-12-21T14:18:17.936Z",
+  "totalQuotes": 13,
+  "totalCharacters": 9,
+  "lastUpdated": "2026-12-24T23:38:02.969Z",
   "quotes": [
     {
       "id": "quote_9208_1789907395940",
@@ -64,6 +64,11 @@
       "id": "quote_9427_1797862697936",
       "character": "Guy Crimson",
       "quote": "I am the one who rules over all demons. To me, you are nothing more than a speck of dust."
+    },
+    {
+      "id": "quote_9445_1798155482969",
+      "character": "Great Sage",
+      "quote": "Answer. The subject 'Rimuru Tempest' has successfully evolved into a True Demon Lord."
     }
   ]
 }
