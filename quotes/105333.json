@@ -1,9 +1,9 @@
 {
   "name": "Dr. STONE",
   "anilistId": 105333,
-  "totalQuotes": 6,
+  "totalQuotes": 7,
   "totalCharacters": 3,
-  "lastUpdated": "2026-12-16T12:01:42.808Z",
+  "lastUpdated": "2026-12-26T22:48:52.882Z",
   "quotes": [
     {
       "id": "quote_9372_1797271991421",
@@ -34,6 +34,11 @@
       "id": "quote_9396_1797422502808",
       "character": "Tsukasa Shishio",
       "quote": "I’ll promise you one thing: you two will never be in danger again."
+    },
+    {
+      "id": "quote_9455_1798325332882",
+      "character": "Senku Ishigami",
+      "quote": "Let me teach you, big Oaf…. It’s not that there are things that science can’t explain. You look for the rules behind those things. Science is just a name for the steady, pain-in-the-ass effort that goes behind it."
     }
   ]
 }

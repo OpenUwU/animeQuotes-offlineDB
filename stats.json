@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9454,
+  "totalQuotes": 9455,
   "totalAnime": 737,
   "totalCharacters": 2389,
-  "lastUpdated": "2026-12-26T14:17:19.472Z",
+  "lastUpdated": "2026-12-26T22:48:52.922Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -4201,7 +4201,7 @@
     {
       "name": "Dr. STONE",
       "anilistId": 105333,
-      "totalQuotes": 6,
+      "totalQuotes": 7,
       "totalCharacters": 3
     },
     {
