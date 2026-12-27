@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9461,
+  "totalQuotes": 9462,
   "totalAnime": 737,
   "totalCharacters": 2391,
-  "lastUpdated": "2026-12-27T17:35:53.916Z",
+  "lastUpdated": "2026-12-27T22:36:43.220Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -4153,7 +4153,7 @@
     {
       "name": "Kimetsu no Yaiba",
       "anilistId": 101922,
-      "totalQuotes": 14,
+      "totalQuotes": 15,
       "totalCharacters": 7
     },
     {

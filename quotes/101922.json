@@ -1,9 +1,9 @@
 {
   "name": "Kimetsu no Yaiba",
   "anilistId": 101922,
-  "totalQuotes": 14,
+  "totalQuotes": 15,
   "totalCharacters": 7,
-  "lastUpdated": "2026-12-21T15:18:24.449Z",
+  "lastUpdated": "2026-12-27T22:36:43.198Z",
   "quotes": [
     {
       "id": "quote_9224_1789909370536",
@@ -74,6 +74,11 @@
       "id": "quote_9428_1797866304449",
       "character": "Muzan Kibutsuji",
       "quote": "Does my complexion look terrible to you? Does my face look pale to you? Do I look weak to you? Does it look like I haven’t got long to live? Does it look like I’m close to death?"
+    },
+    {
+      "id": "quote_9462_1798411003198",
+      "character": "Muzan Kibutsuji",
+      "quote": "It’s only natural for demons to defeat Humans."
     }
   ]
 }
