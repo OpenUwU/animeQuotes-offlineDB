@@ -1,9 +1,9 @@
 {
   "name": "ONE PIECE",
   "anilistId": 21,
-  "totalQuotes": 263,
-  "totalCharacters": 49,
-  "lastUpdated": "2026-12-26T14:17:19.454Z",
+  "totalQuotes": 265,
+  "totalCharacters": 50,
+  "lastUpdated": "2026-12-27T14:35:32.383Z",
   "quotes": [
     {
       "id": "quote_3083_1755663660339",
@@ -1319,6 +1319,16 @@
       "id": "quote_9454_1798294639454",
       "character": "Roronoa Zoro",
       "quote": "Bring on the hardship. It’s preferred in a path of carnage."
+    },
+    {
+      "id": "quote_9459_1798382130893",
+      "character": "Roronoa Zoro",
+      "quote": "You’ve underestimated me, snow woman. When you thought you couldn’t beat me, you should have run."
+    },
+    {
+      "id": "quote_9460_1798382132382",
+      "character": "Emporio Ivankov",
+      "quote": "Miraclesonly happen to those who never give up."
     }
   ]
 }
