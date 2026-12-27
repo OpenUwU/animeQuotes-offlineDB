@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9457,
+  "totalQuotes": 9458,
   "totalAnime": 737,
   "totalCharacters": 2390,
-  "lastUpdated": "2026-12-27T02:49:29.411Z",
+  "lastUpdated": "2026-12-27T12:35:09.711Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -4231,7 +4231,7 @@
     {
       "name": "Jujutsu Kaisen",
       "anilistId": 113415,
-      "totalQuotes": 16,
+      "totalQuotes": 17,
       "totalCharacters": 6
     },
     {
