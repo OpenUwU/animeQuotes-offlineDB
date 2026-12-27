@@ -1,9 +1,9 @@
 {
   "name": "Re:ZERO -Starting Life in Another World-",
   "anilistId": 21355,
-  "totalQuotes": 17,
-  "totalCharacters": 5,
-  "lastUpdated": "2026-12-11T08:59:20.803Z",
+  "totalQuotes": 18,
+  "totalCharacters": 6,
+  "lastUpdated": "2026-12-27T01:49:19.610Z",
   "quotes": [
     {
       "id": "quote_72_1772286697762",
@@ -89,6 +89,11 @@
       "id": "quote_9339_1796979560803",
       "character": "Roswaal L. Mathers",
       "quote": "When those on top move, the people move. When the people move, things move."
+    },
+    {
+      "id": "quote_9456_1798336159610",
+      "character": "Otto Suwen",
+      "quote": "Die... Die... So that I can live."
     }
   ]
 }

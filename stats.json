@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9455,
+  "totalQuotes": 9456,
   "totalAnime": 737,
-  "totalCharacters": 2389,
-  "lastUpdated": "2026-12-26T22:48:52.922Z",
+  "totalCharacters": 2390,
+  "lastUpdated": "2026-12-27T01:49:19.634Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -3841,8 +3841,8 @@
     {
       "name": "Re:ZERO -Starting Life in Another World-",
       "anilistId": 21355,
-      "totalQuotes": 17,
-      "totalCharacters": 5
+      "totalQuotes": 18,
+      "totalCharacters": 6
     },
     {
       "name": "Gate: Jieitai Kanochi nite Kaku Tatakaeri",
