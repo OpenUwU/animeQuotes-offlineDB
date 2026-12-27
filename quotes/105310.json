@@ -1,9 +1,9 @@
 {
   "name": "Enen no Shouboutai",
   "anilistId": 105310,
-  "totalQuotes": 9,
+  "totalQuotes": 10,
   "totalCharacters": 6,
-  "lastUpdated": "2026-12-23T15:22:32.731Z",
+  "lastUpdated": "2026-12-27T17:35:53.888Z",
   "quotes": [
     {
       "id": "quote_9229_1789909670320",
@@ -49,6 +49,11 @@
       "id": "quote_9441_1798039352731",
       "character": "Arthur Boyle",
       "quote": "Sometimes you see things, by closing your eyes."
+    },
+    {
+      "id": "quote_9461_1798392953887",
+      "character": "Akitaru Obi",
+      "quote": "Never show your weapons in front of the next of kin. if you can't do that, then I don't want you in my unit."
     }
   ]
 }
