@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9456,
+  "totalQuotes": 9457,
   "totalAnime": 737,
   "totalCharacters": 2390,
-  "lastUpdated": "2026-12-27T01:49:19.634Z",
+  "lastUpdated": "2026-12-27T02:49:29.411Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -259,7 +259,7 @@
     {
       "name": "Hunter X Hunter",
       "anilistId": 136,
-      "totalQuotes": 45,
+      "totalQuotes": 46,
       "totalCharacters": 20
     },
     {

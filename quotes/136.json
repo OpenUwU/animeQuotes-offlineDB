@@ -1,9 +1,9 @@
 {
   "name": "Hunter X Hunter",
   "anilistId": 136,
-  "totalQuotes": 45,
+  "totalQuotes": 46,
   "totalCharacters": 20,
-  "lastUpdated": "2026-12-26T08:46:11.303Z",
+  "lastUpdated": "2026-12-27T02:49:29.390Z",
   "quotes": [
     {
       "id": "quote_887_1755663472986",
@@ -229,6 +229,11 @@
       "id": "quote_9450_1798274771303",
       "character": "Ging Freecss",
       "quote": "You should enjoy the little detours to the fullest. Because that’s where you’ll find the things more important than what you want."
+    },
+    {
+      "id": "quote_9457_1798339769390",
+      "character": "Ging Freecss",
+      "quote": "An apology is a promise to do things differently next time, and to keep the promise."
     }
   ]
 }
