@@ -1,9 +1,9 @@
 {
   "name": "Kimetsu no Yaiba",
   "anilistId": 101922,
-  "totalQuotes": 15,
-  "totalCharacters": 7,
-  "lastUpdated": "2026-12-27T22:36:43.198Z",
+  "totalQuotes": 16,
+  "totalCharacters": 8,
+  "lastUpdated": "2026-12-28T17:46:21.657Z",
   "quotes": [
     {
       "id": "quote_9224_1789909370536",
@@ -79,6 +79,11 @@
       "id": "quote_9462_1798411003198",
       "character": "Muzan Kibutsuji",
       "quote": "It’s only natural for demons to defeat Humans."
+    },
+    {
+      "id": "quote_9465_1798479981657",
+      "character": "Nezuko Kamado",
+      "quote": "It would be great if I could meet a man like a Hisha."
     }
   ]
 }
