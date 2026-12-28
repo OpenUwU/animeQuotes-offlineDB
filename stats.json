@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9462,
+  "totalQuotes": 9463,
   "totalAnime": 737,
   "totalCharacters": 2391,
-  "lastUpdated": "2026-12-27T22:36:43.220Z",
+  "lastUpdated": "2026-12-27T23:36:53.837Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -4333,7 +4333,7 @@
     {
       "name": "Kaijuu 8-gou",
       "anilistId": 153288,
-      "totalQuotes": 9,
+      "totalQuotes": 10,
       "totalCharacters": 3
     },
     {
