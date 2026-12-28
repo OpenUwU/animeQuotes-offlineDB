@@ -1,9 +1,9 @@
 {
   "name": "Re:ZERO -Starting Life in Another World-",
   "anilistId": 21355,
-  "totalQuotes": 18,
-  "totalCharacters": 6,
-  "lastUpdated": "2026-12-27T01:49:19.610Z",
+  "totalQuotes": 19,
+  "totalCharacters": 7,
+  "lastUpdated": "2026-12-28T18:46:27.519Z",
   "quotes": [
     {
       "id": "quote_72_1772286697762",
@@ -94,6 +94,11 @@
       "id": "quote_9456_1798336159610",
       "character": "Otto Suwen",
       "quote": "Die... Die... So that I can live."
+    },
+    {
+      "id": "quote_9466_1798483587519",
+      "character": "Emilia",
+      "quote": "Rem? Is that a name I should know?"
     }
   ]
 }
