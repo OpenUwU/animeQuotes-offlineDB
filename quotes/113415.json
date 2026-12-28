@@ -1,9 +1,9 @@
 {
   "name": "Jujutsu Kaisen",
   "anilistId": 113415,
-  "totalQuotes": 16,
+  "totalQuotes": 17,
   "totalCharacters": 6,
-  "lastUpdated": "2026-12-23T20:25:08.444Z",
+  "lastUpdated": "2026-12-27T12:35:09.693Z",
   "quotes": [
     {
       "id": "quote_9214_1789907470512",
@@ -84,6 +84,11 @@
       "id": "quote_9444_1798057508444",
       "character": "Wasuke Itadori",
       "quote": "It doesn’t have to be everyone, just help the people around you, as much as you can. Wasuke Itadori"
+    },
+    {
+      "id": "quote_9458_1798374909692",
+      "character": "Satoru Gojo",
+      "quote": "Maybe I should just kill all the higher ups."
     }
   ]
 }

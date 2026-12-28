@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9449,
+  "totalQuotes": 9466,
   "totalAnime": 737,
-  "totalCharacters": 2388,
-  "lastUpdated": "2026-12-25T22:04:15.928Z",
+  "totalCharacters": 2393,
+  "lastUpdated": "2026-12-28T18:46:27.545Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -49,8 +49,8 @@
     {
       "name": "ONE PIECE",
       "anilistId": 21,
-      "totalQuotes": 261,
-      "totalCharacters": 49
+      "totalQuotes": 265,
+      "totalCharacters": 50
     },
     {
       "name": "School Rumble",
@@ -259,7 +259,7 @@
     {
       "name": "Hunter X Hunter",
       "anilistId": 136,
-      "totalQuotes": 44,
+      "totalQuotes": 46,
       "totalCharacters": 20
     },
     {
@@ -3841,8 +3841,8 @@
     {
       "name": "Re:ZERO -Starting Life in Another World-",
       "anilistId": 21355,
-      "totalQuotes": 17,
-      "totalCharacters": 5
+      "totalQuotes": 19,
+      "totalCharacters": 7
     },
     {
       "name": "Gate: Jieitai Kanochi nite Kaku Tatakaeri",
@@ -3895,7 +3895,7 @@
     {
       "name": "My Hero Academia",
       "anilistId": 21459,
-      "totalQuotes": 27,
+      "totalQuotes": 28,
       "totalCharacters": 14
     },
     {
@@ -4153,8 +4153,8 @@
     {
       "name": "Kimetsu no Yaiba",
       "anilistId": 101922,
-      "totalQuotes": 14,
-      "totalCharacters": 7
+      "totalQuotes": 16,
+      "totalCharacters": 8
     },
     {
       "name": "Golden Time",
@@ -4195,13 +4195,13 @@
     {
       "name": "Enen no Shouboutai",
       "anilistId": 105310,
-      "totalQuotes": 9,
+      "totalQuotes": 11,
       "totalCharacters": 6
     },
     {
       "name": "Dr. STONE",
       "anilistId": 105333,
-      "totalQuotes": 6,
+      "totalQuotes": 7,
       "totalCharacters": 3
     },
     {
@@ -4231,7 +4231,7 @@
     {
       "name": "Jujutsu Kaisen",
       "anilistId": 113415,
-      "totalQuotes": 16,
+      "totalQuotes": 17,
       "totalCharacters": 6
     },
     {
@@ -4327,13 +4327,13 @@
     {
       "name": "Ore dake Level Up na Ken",
       "anilistId": 151807,
-      "totalQuotes": 6,
-      "totalCharacters": 3
+      "totalQuotes": 7,
+      "totalCharacters": 4
     },
     {
       "name": "Kaijuu 8-gou",
       "anilistId": 153288,
-      "totalQuotes": 9,
+      "totalQuotes": 10,
       "totalCharacters": 3
     },
     {
